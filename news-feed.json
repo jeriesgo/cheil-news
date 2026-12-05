@@ -1,0 +1,417 @@
+{
+ "version": 1,
+ "generatedAt": "2026-12-05T05:30:41.954Z",
+ "mode": "free",
+ "model": "free",
+ "markets": [
+  "AL",
+  "AT",
+  "BE",
+  "BA",
+  "BG",
+  "HR",
+  "CZ",
+  "DK",
+  "EE",
+  "FI",
+  "FR",
+  "DE",
+  "GR",
+  "HU",
+  "IE",
+  "IT",
+  "LV",
+  "LT",
+  "MK",
+  "NL",
+  "NO",
+  "PL",
+  "PT",
+  "RO",
+  "RS",
+  "SK",
+  "SI",
+  "ES",
+  "SE",
+  "CH",
+  "UA",
+  "UK"
+ ],
+ "items": [
+  {
+   "id": "AT-438a0bae07e7",
+   "market": "AT",
+   "category": "election",
+   "title": {
+    "es": "Wie die mögliche Wahl von Ulrich Siegmund Schwarz-Rot spaltet",
+    "en": "Wie die mögliche Wahl von Ulrich Siegmund Schwarz-Rot spaltet"
+   },
+   "note": {
+    "es": "Noticia en 6 medios. Titular original; abre la noticia para ver el detalle.",
+    "en": "Covered by 6 outlets. Original headline; open the story for details."
+   },
+   "source": "FAZ",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPeGdhWEJtUlFLbEZaamlEaEZqWE56WlREX1M4WXBNaFMzMzdraS1PR2tSeUNMc0NwUktYV2cySDFqZ1hmbG5VRlNoUkNna3pkVUd1UWVEUTNJS2FsRkg1WlhHb3N0Yzk1dUxocDc2a3VXZE9sdE1aUEktMlVvbEVpYWhCRmFLTGJuN0lOZnowcy13SG0zdjZfVFZkOWtwa2xYeV9wTnRYQWs5OUc0R1JQcGYyTHBGX0ZQMG5lbg?oc=5",
+   "publishedAt": "2026-12-04T18:27:48.000Z",
+   "original": true,
+   "sample": false
+  },
+  {
+   "id": "BE-4c0f5fe04fa4",
+   "market": "BE",
+   "category": "strike",
+   "title": {
+    "es": "Grève dans les ports français : cette décision de Bruxelles qui met les marins en colère",
+    "en": "Grève dans les ports français : cette décision de Bruxelles qui met les marins en colère"
+   },
+   "note": {
+    "es": "Noticia en 5 medios. Titular original; abre la noticia para ver el detalle.",
+    "en": "Covered by 5 outlets. Original headline; open the story for details."
+   },
+   "source": "Linternaute.com",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNWjkweGRlbU1JWWVza0Y5N1JFeS1FUkc5X2RQaHlLa3lLQVpkdWZpVmxrOVkxenU0S1Q1Tmp3WkpPR0o1SWNNMV9GQUZQdW9WVFY3WlZJMTZYWV9sWXU1bGFwbnZNTW9UTms0NERYYXpGYVhEN00wR254Q042cjhwenhqQjBqOVVUN0dnOXNuSVp6a1dOR2xNT0hHN1BvNjFkei1hclBiUUFabVRFeEhQSUVoRG41NE82ek5PbG1YdVd5ZjJubllheHoycHhJSVFraERpeFRRX0pSOWc?oc=5",
+   "publishedAt": "2026-12-04T16:12:11.000Z",
+   "original": true,
+   "sample": false
+  },
+  {
+   "id": "BG-cb62d76c2f88",
+   "market": "BG",
+   "category": "strike",
+   "title": {
+    "es": "Обща стачка парализира Италия: Хората настояват за най-малко 20% увеличение на заплатите",
+    "en": "Обща стачка парализира Италия: Хората настояват за най-малко 20% увеличение на заплатите"
+   },
+   "note": {
+    "es": "Noticia en 17 medios. Titular original; abre la noticia para ver el detalle.",
+    "en": "Covered by 17 outlets. Original headline; open the story for details."
+   },
+   "source": "БНТ Новини",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxORV80Z1NROXBES3dOYXAySjhGQS1iSHNhcFZ6aTUzR0ZIc1F1Yi1DMlZfenpvVG5fOXhLMWQxY2dTMGEyQnRVWk4tM2l3TUZQdENFUlpxYmlDWklYNnlGNTFmWVJCYTBnOUJ2S1BVU19kMDJzUVFOZ3hqcFRvVzdpWjl1ZU5PUTJmd3FuM3NEb1VILVozY3pSb0dBdjF6MW5ySHBGN0tTamxpVmF0eHdKa0pyZDNvT1BWdkMtX083dmxocHIwQU5ER0RrSEtzZw?oc=5",
+   "publishedAt": "2026-12-04T17:47:00.000Z",
+   "original": true,
+   "sample": false
+  },
+  {
+   "id": "HR-2d30f2930cc7",
+   "market": "HR",
+   "category": "weather",
+   "title": {
+    "es": "Aviso naranja por viento fuerte en Velebit channel region",
+    "en": "Orange warning for strong winds in Velebit channel region"
+   },
+   "note": {
+    "es": "Revisa piezas de exterior en la zona y prevé posibles retrasos.",
+    "en": "Review outdoor content in the area and allow for possible delays."
+   },
+   "source": "MeteoAlarm",
+   "url": "https://meteoalarm.org",
+   "publishedAt": "2026-12-04T23:01:01.000Z",
+   "sample": false
+  },
+  {
+   "id": "CZ-44a2ad8b4ee0",
+   "market": "CZ",
+   "category": "election",
+   "title": {
+    "es": "Kandidáti Provodovice – Komunální volby 2026",
+    "en": "Kandidáti Provodovice – Komunální volby 2026"
+   },
+   "note": {
+    "es": "Noticia en 10 medios. Titular original; abre la noticia para ver el detalle.",
+    "en": "Covered by 10 outlets. Original headline; open the story for details."
+   },
+   "source": "Přerovský deník",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQQWVJemhmMDBpRHZnenlvUkYzWEVkNW1rQjFGcFpDZm5ySWktQ1dPNldmLVVla2ZQUklPZTJEeHpnRjkxdEd4OUlvSXhZOVpiLXd3bW92RW0zWkNBVFUtWktQNjRLNjRMcmFYZVA2MnFBYjdBdGR3ZHppQnA1UG5ROGJDMG51Y3VMS041RnpBTno?oc=5",
+   "publishedAt": "2026-12-04T20:41:37.000Z",
+   "original": true,
+   "sample": false
+  },
+  {
+   "id": "FR-7db7e3665ad9",
+   "market": "FR",
+   "category": "strike",
+   "title": {
+    "es": "Les métros, funiculaires et trambus en grève à Lyon ce week-end pour la Fête des lumières 2026",
+    "en": "Les métros, funiculaires et trambus en grève à Lyon ce week-end pour la Fête des lumières 2026"
+   },
+   "note": {
+    "es": "Noticia en 7 medios. Titular original; abre la noticia para ver el detalle.",
+    "en": "Covered by 7 outlets. Original headline; open the story for details."
+   },
+   "source": "mesinfos",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQR1V3X2xEZ3lVdmVJZC12V2ZfSVNQVXZMRUxrTTVkNGxoX1lTbFFJS185azh1dzBOMWRaQnpMWVNrS1RpZGttMXc2SmhsdjV0UlNtVnFaX1JiMjJPNlNnem9JVEtXcG1SSlU2am9OTS1MLXhIOXM5YVhiRUkzWE5Wd1QwWHRMbUhpdHBwMGpxdUdEVmhzbGlXYktHa1FNV2l5Z0otb29JczBLQ2VvX2V2Q1Q0SnlXNk1kb0N5dDBDQm4zaUI0NFBhSFlhcUM3VUYwQUE?oc=5",
+   "publishedAt": "2026-12-04T15:44:00.000Z",
+   "original": true,
+   "sample": false
+  },
+  {
+   "id": "DE-6bf81072ebd0",
+   "market": "DE",
+   "category": "election",
+   "title": {
+    "es": "Vor Siegmund-Wahl: Grüne fordern klare Ansage von Merz zu Sachsen-Anhalt",
+    "en": "Vor Siegmund-Wahl: Grüne fordern klare Ansage von Merz zu Sachsen-Anhalt"
+   },
+   "note": {
+    "es": "Noticia en 7 medios. Titular original; abre la noticia para ver el detalle.",
+    "en": "Covered by 7 outlets. Original headline; open the story for details."
+   },
+   "source": "n-tv.de",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPM3NuOWpZYXJnMGhwUkk0WmJSalJ1ZHI4ZUFrNGxBNm10S3NJZ3NtcE1jc0VoMWdDVEdCMnJfREZvZDFPTUh4VkhCdUtXTlFkU2E3SkM1QXQyTkRxcjgwd3M0OTByQWlySzZ0YWlUX3JvQUxadjFtTDRlbHV0TmI1R2ptYlFLVjE1el9kZjBYemd5cFVxUWxoUy1sTnpURjA?oc=5",
+   "publishedAt": "2026-12-04T20:17:02.000Z",
+   "original": true,
+   "sample": false
+  },
+  {
+   "id": "GR-5e3ce0f9f0f0",
+   "market": "GR",
+   "category": "election",
+   "title": {
+    "es": "Σερβία: Το κόμμα του Βούτσιτς θα μποϊκοτάρει τις προεδρικές εκλογές",
+    "en": "Σερβία: Το κόμμα του Βούτσιτς θα μποϊκοτάρει τις προεδρικές εκλογές"
+   },
+   "note": {
+    "es": "Noticia en 5 medios. Titular original; abre la noticia para ver el detalle.",
+    "en": "Covered by 5 outlets. Original headline; open the story for details."
+   },
+   "source": "Kathimerini",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdURwUFdiOTZqT0ZSYTlzeklsbTVzRkdTcEFJZTFkeEs4UXc3Z1pfOEVtN0wxT3ZSejcwdGtrMk9TQlJjZWRWVXU5UFA4N0t0ajZYX0FXckxPdy1mY1VPNWk1VDVFeXhMUGVJcnEwSFZPY0ZNN0t3UDdXMHNVbk1ZdXdVLUlUa3E0VGZ4TkFTNjU3SzdVZlMya0J3WnBFb3U0ZDAyRVVKQlk2c3RpUm1jUw?oc=5",
+   "publishedAt": "2026-12-04T10:16:43.000Z",
+   "original": true,
+   "sample": false
+  },
+  {
+   "id": "HU-6efb7dcdd4ea",
+   "market": "HU",
+   "category": "election",
+   "title": {
+    "es": "Szigorítják az e-rollerek szabályozását, jövő év elején érkezik a nyugdíjas SZÉP-kártya, nem lesz még előrehozott önkormányzati választás (frissül) – Szegedi hírek",
+    "en": "Szigorítják az e-rollerek szabályozását, jövő év elején érkezik a nyugdíjas SZÉP-kártya, nem lesz még előrehozott önkormányzati választás (frissül) – Szegedi hírek"
+   },
+   "note": {
+    "es": "Noticia en 4 medios. Titular original; abre la noticia para ver el detalle.",
+    "en": "Covered by 4 outlets. Original headline; open the story for details."
+   },
+   "source": "Szeged365",
+   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQeXJSTi1uVHhic01taEJkOFNNUnQxYzhjV3RQcE5IeUdqV3UyVVNpd1pZZkhuU3Y2WVZJay1SaWVxX09VXzhKY1FZSGFkTjhLUkRrUUFGUkVwTDdIeXZoZ0dfc09BR3J2Qnc5MHRaaENiNjBkaU5JWkgtWFNwVlZUNFVFU0RwMG1LN0pDenNhNDlwT2FtUGNwYlJJLWVIa3pFbWRHa25qMDBhNXlhSkoyNXZBWHFfSGJLbGhyVDVONHFOOHZCd1o4SmhhRE5ERndreEF2TFFXdWRtVm9MTVZ1ZUN0RkJBR2hQLWd1ZGxOTlhkZGtEaFV5VzlPOA?oc=5",
+   "publishedAt": "2026-12-04T16:13:36.000Z",
+   "original": true,
+   "sample": false
+  },
+  {
+   "id": "IE-7eb799029f14",
+   "market": "IE",
+   "category": "election",
+   "title": {
+    "es": "ODIHR opens election observation mission ahead of early presidential election in Serbia",
+    "en": "ODIHR opens election observation mission ahead of early presidential election in Serbia"
+   },
+   "note": {
+    "es": "Noticia en 3 medios. Titular original; abre la noticia para ver el detalle.",
+    "en": "Covered by 3 outlets. Original headline; open the story for details."
+   },
+   "source": "European Interest",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQREhZRnhLZTZvakpHa3R6UUlJZFF3c3lqOHlUaXdoUlNIdW9GelRQLUJjay1xdVk3S3psRnZoVGFMRUUxN3Z6aV9LemtvOE8tbVB6RXlLTUQyTldiQUxZWV91LW0wNENYZG5GNGxDRlZ2T0hZNmt2V0k2TGZja3BKaUxtWEV1YURqbXdSeEpDMjN6d1QtV3hJdURick1XQjRDN1Jxc3RvMEV3Z1hwalNHdWZfT1pqaEM4MXM5YQ?oc=5",
+   "publishedAt": "2026-12-04T23:00:03.000Z",
+   "original": true,
+   "sample": false
+  },
+  {
+   "id": "IT-af308b87fd8c",
+   "market": "IT",
+   "category": "strike",
+   "title": {
+    "es": "Voli garantiti in caso di sciopero: 4 dicembre 2026",
+    "en": "Voli garantiti in caso di sciopero: 4 dicembre 2026"
+   },
+   "note": {
+    "es": "Noticia en 31 medios. Titular original; abre la noticia para ver el detalle.",
+    "en": "Covered by 31 outlets. Original headline; open the story for details."
+   },
+   "source": "Ente Nazionale per l'Aviazione Civile",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOUXRfVzlSa09zM2JhbUN1WW1vR1lqRVh4RWtEODRPaXNEOVVhbl8tbmh6V0tvanB4N1N0SFl4SFg2TE5BbWR4YTVnaHE5VXozMGNMZHNSbTBMWUtEWGZWV3lZTTd5U2lCSEl3SUlEUXdaWnNobk95aENvaEFBSHltZ0pSbWZPSWc?oc=5",
+   "publishedAt": "2026-12-04T20:32:54.000Z",
+   "original": true,
+   "sample": false
+  },
+  {
+   "id": "NL-3c98f6e24979",
+   "market": "NL",
+   "category": "election",
+   "title": {
+    "es": "Veere zoekt stemmentellers voor verkiezingen in 2027",
+    "en": "Veere zoekt stemmentellers voor verkiezingen in 2027"
+   },
+   "note": {
+    "es": "Noticia en 3 medios. Titular original; abre la noticia para ver el detalle.",
+    "en": "Covered by 3 outlets. Original headline; open the story for details."
+   },
+   "source": "pzc.nl",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPaDNGSWJXbnhwdkNNTW9jQXltVTExeGFWNnBRSGstUl9EZjdJRTJMRU1UTDNfR1pwcGxrcnlTVk8xTHhmR2tUWjMyRWx5VTI3dWFsTDFGOWU5MS1kcXpFdTI0Z09DeTY3TUZHNVlVUmxEcGk2eFByS2dISmdwSERkVUJYbzBNQTkzMW45djhwMWw?oc=5",
+   "publishedAt": "2026-12-04T07:37:00.000Z",
+   "original": true,
+   "sample": false
+  },
+  {
+   "id": "NO-339d6ebd88dc",
+   "market": "NO",
+   "category": "weather",
+   "title": {
+    "es": "Aviso naranja por lluvias intensas en Inner parts of Salten, Ofoten and South Troms",
+    "en": "Orange warning for heavy rain in Inner parts of Salten, Ofoten and South Troms"
+   },
+   "note": {
+    "es": "Revisa piezas de exterior en la zona y prevé posibles retrasos.",
+    "en": "Review outdoor content in the area and allow for possible delays."
+   },
+   "source": "MeteoAlarm",
+   "url": "https://meteoalarm.org",
+   "publishedAt": "2026-12-03T23:00:00.000Z",
+   "sample": false
+  },
+  {
+   "id": "PL-47feddd46719",
+   "market": "PL",
+   "category": "election",
+   "title": {
+    "es": "PiS szykuje wybory wewnętrzne. Na początku roku wskażą szefów struktur",
+    "en": "PiS szykuje wybory wewnętrzne. Na początku roku wskażą szefów struktur"
+   },
+   "note": {
+    "es": "Noticia en 4 medios. Titular original; abre la noticia para ver el detalle.",
+    "en": "Covered by 4 outlets. Original headline; open the story for details."
+   },
+   "source": "WP Wiadomości",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSU91cGRtWWlZdmNlWE1UMFVVc0lpbnBvX0pQOTdRODlrZTd2Y2lRbW9UR1hYV0gzQUt5Tzhib255ZG80a1M5U2ZiU3NxRUJvS3prc0FoRGdvSi03bHozckRZQ1RRT2ctYmhRR1lwLUV1V09xS0g3VEdEclpjTlpUazBUWmFBRXZoLTg3dnVsRVkyVWVidFlaak5iNVI4LXl3d3l6S19GQWtIbG0tUUw2SjVB?oc=5",
+   "publishedAt": "2026-12-04T09:08:34.000Z",
+   "original": true,
+   "sample": false
+  },
+  {
+   "id": "PT-7be8be7788a8",
+   "market": "PT",
+   "category": "strike",
+   "title": {
+    "es": "FENPROF desmente notícia do «Notícias ao Minuto» sobre alegadas greves nos dias 7, 9 e 14 de dezembro",
+    "en": "FENPROF desmente notícia do «Notícias ao Minuto» sobre alegadas greves nos dias 7, 9 e 14 de dezembro"
+   },
+   "note": {
+    "es": "Noticia en 6 medios. Titular original; abre la noticia para ver el detalle.",
+    "en": "Covered by 6 outlets. Original headline; open the story for details."
+   },
+   "source": "FENPROF",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQRVZ1TlhYRVRiN0s1YXpmdDhEM3ltSm9uWXV3SjBZTjNXLTU0WGVWVFkzeXBQaUJjMXBMSE14dWVYRTB0Y2hrRHh6SFZMQjlLUjlNbFZhOHBVWFB2Y2N0NVVndXlicFdKdnZmTVRrS3gyTVdNVnE1UUQyWVBqcW8ySXFvc1ZGSlpsaTBDcF9OLTMtUEhmVkRwRnRKTnFoZUpQRkVXQk50Q250ZE5Vay0ySWp0ckktellkak44NVlB?oc=5",
+   "publishedAt": "2026-12-04T15:00:03.000Z",
+   "original": true,
+   "sample": false
+  },
+  {
+   "id": "RO-a955455a7a25",
+   "market": "RO",
+   "category": "strike",
+   "title": {
+    "es": "Grevă generală în Italia: sunt proteste în marile orașe și probleme în transporturi. Zborurile pot fi...",
+    "en": "Grevă generală în Italia: sunt proteste în marile orașe și probleme în transporturi. Zborurile pot fi..."
+   },
+   "note": {
+    "es": "Noticia en 8 medios. Titular original; abre la noticia para ver el detalle.",
+    "en": "Covered by 8 outlets. Original headline; open the story for details."
+   },
+   "source": "Digi24",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNbU8zNzFTRWZTMUw1clRwcE9jVkxGS3dFWVhGdzQzSUMwWlF5OXkyR1VMTmdrdzY0aVRoRXl5Z1dsdzhFUXpxZlp0XzdpUjhCNVM0TGthdHBKc3M0VTl6WVg3QjF5R2pDbXdBbGxiUjZSN3paOXdtV0RMZWNvNi1jODBTTVI1YXgzaXdmb0djY3FxQ3E5MmN6MkdWZm94TkEyNWpvQkpJOUdzSGZWMmN0cFNVRTZ4WExld1BHdVRzNnY5UXpCdHdrRHFLZVBwODdrNnhDdTEwOTEwWVdRaUViT2JtdVl0RGPSAfIBQVVfeXFMTVQ4QkRkRXh1bHBsS20tOHpUSkJsWS1TamRKVzY3N2JOSzlZM2k4U1YzRGlqSEZhZFkwMkFadjN2Zk5qQ1piQkVlVDR0WFZXVmlJYTJpRzZaNDZoSzJfOEVRYXJRR3pmWTVIUGwxOWR0V2RoTWVOaVY1OHJrZjZKRjZxQmNpZEloNGM0SW9PbGIyWjRZVUVNSHdwT3pRQkxPU19yZlBvWTE1czZhQm45MmpoYllTaWpob1lpOTF0Y1dfLWdzb1F4OFcxaVZXcWZhUmEtY2pBaGozZjlnYndQUlRPSU5BNlRlV2FRNmZRYzN5Ync?oc=5",
+   "publishedAt": "2026-12-04T09:54:13.000Z",
+   "original": true,
+   "sample": false
+  },
+  {
+   "id": "RS-411605f0a793",
+   "market": "RS",
+   "category": "weather",
+   "title": {
+    "es": "Aviso naranja por nieve y hielo en 10 zonas de Serbia",
+    "en": "Orange warning for snow and ice in 10 areas of Serbia"
+   },
+   "note": {
+    "es": "Revisa piezas de exterior en la zona y prevé posibles retrasos.",
+    "en": "Review outdoor content in the area and allow for possible delays."
+   },
+   "source": "MeteoAlarm",
+   "url": "https://meteoalarm.org",
+   "publishedAt": "2026-12-04T23:00:00.000Z",
+   "sample": false
+  },
+  {
+   "id": "RS-b69224cbc139",
+   "market": "RS",
+   "category": "election",
+   "title": {
+    "es": "Studenti i za vikend obilaze Srbiju, predsednički izbori su na pomolu",
+    "en": "Studenti i za vikend obilaze Srbiju, predsednički izbori su na pomolu"
+   },
+   "note": {
+    "es": "Noticia en 6 medios. Titular original; abre la noticia para ver el detalle.",
+    "en": "Covered by 6 outlets. Original headline; open the story for details."
+   },
+   "source": "N1",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdjhpWjQwVDVYLTlJQXFZUzVvVXlGZmhNdEstckE1UkhFQjBSbmNUd1dJa0VFby04ek9maDZCY3RCUWRoYkdBd3pscmVJUDdqbF83SW9zc2VnYU9tYWRWNVdwTFdBVzl2WjVCU0N5YzZVU2dTYmUwUG81bTZzM1NVd3pJWjAxN3VKcTIwTE9RMTV3eVRManFuUg?oc=5",
+   "publishedAt": "2026-12-04T23:02:19.000Z",
+   "original": true,
+   "sample": false
+  },
+  {
+   "id": "SK-f30743490915",
+   "market": "SK",
+   "category": "election",
+   "title": {
+    "es": "Elon Musk minul na voľby vyše 500 miliónov dolárov. Po drvivej porážke republikánov hovorí, že sa cíti hlúpo",
+    "en": "Elon Musk minul na voľby vyše 500 miliónov dolárov. Po drvivej porážke republikánov hovorí, že sa cíti hlúpo"
+   },
+   "note": {
+    "es": "Noticia en 4 medios. Titular original; abre la noticia para ver el detalle.",
+    "en": "Covered by 4 outlets. Original headline; open the story for details."
+   },
+   "source": "Aktuality",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNa1RtdkZjRUdCZkRuZ1hEY0Y3anF5WGFxNlRTY1Y3Y3Nnb3JIT1FNQVNjSHdsZXcwdG1sWUJ0VFgyam9uSUotMUk5TlNWNzl6cmlIY2p1cEI2QlJ4ZktpWU1mV0FWTElyMEJiYzBpR0QwZW9xQWxvOWtINEhFZDlUT1plY25GZ0plc3pPZWFPY0xkVWNUUEg4cUZUQXBmRERabnYxZVYtQzJ5TlpuTFloYmI1cTRsX0RDdHZsWnRleEU1dk1FSkpScEF2UU5VOU5aUzZGTHBPam94bUh2dTctLQ?oc=5",
+   "publishedAt": "2026-12-04T20:55:51.000Z",
+   "original": true,
+   "sample": false
+  },
+  {
+   "id": "ES-db141da0ee4a",
+   "market": "ES",
+   "category": "election",
+   "title": {
+    "es": "ANPE GANA LAS ELECCIONES SINDICALES 2026 EN CASTILLA LA MANCHA Y SIGUE CRECIENDO EN DELEGADOS.",
+    "en": "ANPE GANA LAS ELECCIONES SINDICALES 2026 EN CASTILLA LA MANCHA Y SIGUE CRECIENDO EN DELEGADOS."
+   },
+   "note": {
+    "es": "Noticia en 17 medios. Titular original; abre la noticia para ver el detalle.",
+    "en": "Covered by 17 outlets. Original headline; open the story for details."
+   },
+   "source": "ANPE Castilla La Mancha",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPdUV5QjVDdjFITEZyc0xFZjNsZE1oRURVd0pfeDYtcXNMdjNNbUV5dU5lTUJlNzVqRXVYaXctNDNldFVBdVlUWVVKNl81dUFIWHlXS1dabGViRmw0Yi0wT2RYWDNIdFUzVmhJNlVyWVYyMVRTWDlCOEoxaXV2Nk16cVZZUlVldDBZWTJWNVEteTdrdjc3ZWVGMnRNNUc4OU5ZWVZaX2d6bTVPVlpFYXcxMW5jWUdlT2Q3ZGcwSXhXUnEzODJYUFNDMjctbU9Dc3Z5M1pXVE5UVQ?oc=5",
+   "publishedAt": "2026-12-04T09:33:08.000Z",
+   "original": true,
+   "sample": false
+  },
+  {
+   "id": "UA-39dc485da87f",
+   "market": "UA",
+   "category": "election",
+   "title": {
+    "es": "Вибори ректора НУВГП: хто змагатиметься за посаду в другому турі",
+    "en": "Вибори ректора НУВГП: хто змагатиметься за посаду в другому турі"
+   },
+   "note": {
+    "es": "Noticia en 4 medios. Titular original; abre la noticia para ver el detalle.",
+    "en": "Covered by 4 outlets. Original headline; open the story for details."
+   },
+   "source": "Горинь інфо",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOY09vSHVoWlRQbERaeW1jbExZWUZyaEJZcTRXb2VaTHU0ZkZiVzZXUmx1MXNYc3lXSW8tMDlJb1FFUXJwV05BbU9mSGt4UFQwTDN5ektMNEx6enJyejRkdkluajFWZHZOcEdaOXBpXzF0Y050dTdFbkRvTzgyRENDbmxCczFEZ3VtSVdXNlEwVnRsZw?oc=5",
+   "publishedAt": "2026-12-04T10:20:00.000Z",
+   "original": true,
+   "sample": false
+  }
+ ]
+}
