@@ -1,0 +1,310 @@
+{
+ "version": 1,
+ "generatedAt": "2026-12-12T06:03:34.931Z",
+ "mode": "free",
+ "model": "free",
+ "markets": [
+  "AL",
+  "AT",
+  "BE",
+  "BA",
+  "BG",
+  "HR",
+  "CZ",
+  "DK",
+  "EE",
+  "FI",
+  "FR",
+  "DE",
+  "GR",
+  "HU",
+  "IE",
+  "IT",
+  "LV",
+  "LT",
+  "MK",
+  "NL",
+  "NO",
+  "PL",
+  "PT",
+  "RO",
+  "RS",
+  "SK",
+  "SI",
+  "ES",
+  "SE",
+  "CH",
+  "UA",
+  "UK"
+ ],
+ "items": [
+  {
+   "id": "AT-c6fa487e99b7",
+   "market": "AT",
+   "category": "election",
+   "title": {
+    "es": "Nach der Siegmund-Wahl: CDU keilt gegen Linke, AfD feiert",
+    "en": "Nach der Siegmund-Wahl: CDU keilt gegen Linke, AfD feiert"
+   },
+   "note": {
+    "es": "Noticia en 18 medios. Titular original; abre la noticia para ver el detalle.",
+    "en": "Covered by 18 outlets. Original headline; open the story for details."
+   },
+   "source": "GMX.AT",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUjN5a2JQaHVSZXV2dGItYzdmZDFSWF9fdjA0REk2X00xc3hrU1dab1dIR2JiS1JtUGZZemZUYUZxSWVLR1JoLUxMTkdSODlrQnNRS0JhMGRFN0U1QjNDVGhSa0NPZk5Da3JwQkMxdkdBU2JBY29VclFxVnVScFI3M3pjX0NBbWpxQnRXS1JHdFZPcUFGU0RF?oc=5",
+   "publishedAt": "2026-12-11T14:55:02.000Z",
+   "original": true,
+   "sample": false
+  },
+  {
+   "id": "BE-9c33bfd14045",
+   "market": "BE",
+   "category": "election",
+   "title": {
+    "es": "Élections professionnelles 2026 : les résultats sont disponibles",
+    "en": "Élections professionnelles 2026 : les résultats sont disponibles"
+   },
+   "note": {
+    "es": "Noticia en 12 medios. Titular original; abre la noticia para ver el detalle.",
+    "en": "Covered by 12 outlets. Original headline; open the story for details."
+   },
+   "source": "Ministère des Armées",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNllzRXh2Zjl5dkt3blZlNXZGUnVsR21wcTlGeXpDM1ZCWDdQVG1LU3FJTmZ4czVhdFNUMUNJbVY2WnZIQkZaZGdiWFNkS2pxbjNlSXRUd3dGOFhOTjlZX2RCVjVCdzMzaE5hdXVqNmNyQ3hudU8zRkFNNXVvOXAyQU9Bdm9oZnkxUFJrZ2hfQ2hYU2ZBcXdqWWkxWUJaQlFfWVFV?oc=5",
+   "publishedAt": "2026-12-11T10:32:43.000Z",
+   "original": true,
+   "sample": false
+  },
+  {
+   "id": "BG-ac2c662e957f",
+   "market": "BG",
+   "category": "mourning",
+   "title": {
+    "es": "Днес е ден на траур в община Луковит",
+    "en": "Днес е ден на траур в община Луковит"
+   },
+   "note": {
+    "es": "Noticia en 15 medios. Titular original; abre la noticia para ver el detalle.",
+    "en": "Covered by 15 outlets. Original headline; open the story for details."
+   },
+   "source": "БНР Новини",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZjBNQzNRbkZaWUwzVThMbGRicXlLVHRwXzR1UGU4TmFKYm5YSl9XRXdPZ2pmYlJRN1BDenkxNWJZVFo5UFJvOXhnbU1qX1RLZE5DUEtwYzZMd19YQVAtWW5XWUQwTk1yclZvYkJJNTkzbmZjcThVMGZwek9qNndKb2lrODc?oc=5",
+   "publishedAt": "2026-12-11T09:44:28.000Z",
+   "original": true,
+   "sample": false
+  },
+  {
+   "id": "FR-297d605302b6",
+   "market": "FR",
+   "category": "election",
+   "title": {
+    "es": "Élections professionnelles 2026 : les résultats",
+    "en": "Élections professionnelles 2026 : les résultats"
+   },
+   "note": {
+    "es": "Noticia en 14 medios. Titular original; abre la noticia para ver el detalle.",
+    "en": "Covered by 14 outlets. Original headline; open the story for details."
+   },
+   "source": "FSU Oise",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9FN1dMTnVwREg2THk1R1REZGYwU3VZUVFJNU5MaXVJTWxiSmdEdk5EeGo4ejBsRFBsRUJFdlRzYWJlbERKdFU5NkRRU1hTY0xQdkFzektFVUIwNmJLa21PX2llZ0gwVkVLNHVEdkJPSQ?oc=5",
+   "publishedAt": "2026-12-11T14:17:18.000Z",
+   "original": true,
+   "sample": false
+  },
+  {
+   "id": "DE-a19b9b5c8895",
+   "market": "DE",
+   "category": "election",
+   "title": {
+    "es": "Rhein kritisiert Proteste gegen AfD-Wahl in Sachsen-Anhalt",
+    "en": "Rhein kritisiert Proteste gegen AfD-Wahl in Sachsen-Anhalt"
+   },
+   "note": {
+    "es": "Noticia en 11 medios. Titular original; abre la noticia para ver el detalle.",
+    "en": "Covered by 11 outlets. Original headline; open the story for details."
+   },
+   "source": "Jüdische Allgemeine",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQY3NiQzlPZklvclJJa3lNLTExamVLWnpyUGs5MUZOQW9FVWZrZjRhaHE0NkRQWUtVcGpnYnN5Rk9xa2Y0QnRPR1ByMnRXbzMycjdJTEljV2hCU3ZtbVNULTk2NHRzRmxqelExSFBRY3lyLWpXanRVejdpZkQxT2NNV29yeWJJa180blg2TTBRMTJoVi1LWHJsaHBJSmF3TEY2MVVyTWdn?oc=5",
+   "publishedAt": "2026-12-11T08:31:00.000Z",
+   "original": true,
+   "sample": false
+  },
+  {
+   "id": "GR-0ad9feb8e6f9",
+   "market": "GR",
+   "category": "election",
+   "title": {
+    "es": "Ρένα Δούρου: Ζητάμε παραίτηση του πρωθυπουργού και εκλογές – λύτρωσης τώρα",
+    "en": "Ρένα Δούρου: Ζητάμε παραίτηση του πρωθυπουργού και εκλογές – λύτρωσης τώρα"
+   },
+   "note": {
+    "es": "Noticia en 17 medios. Titular original; abre la noticia para ver el detalle.",
+    "en": "Covered by 17 outlets. Original headline; open the story for details."
+   },
+   "source": "συριζα-πς",
+   "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxNMEJrTnZOcHRDdHVFWG5mX0JKQ3g3dzFuLU9KR0dBdEo1NXFCNFpoWk0xb045WHc5Zk44T3VPLXgtVjZXbGJpVnBJY3RrRlVqYzJuekxrOGk5cXVaN0pVMFBpb3k1ZHdGRzM5VjVTMmZ3WHJBSkI2T0w5Skt1VmtlUG5QaDdzd1FPR2tKZHIxXzYxcGFtVVZRVUNpMnpYbHU0b2FGUFpWdlBRREUxcTdQc0VWcUVtT01yNVExV19pd2FjWVFVUEZ1c193OVdFRHhndEt1Z2dIV29qQmttMkxPeUxMTkZObzFYYWRsT0NoSFVUd3I4eTZYbUNiQS12a0tlQi1xTkJBNDdnbDdjZjl6V0ZpaUNVdExiZ1VMLW1tSGhQQzBGSndLZ1BUSWRsZ3NCNDBwbk5pd2otMWNy?oc=5",
+   "publishedAt": "2026-12-11T12:19:20.000Z",
+   "original": true,
+   "sample": false
+  },
+  {
+   "id": "IT-22a3072bcd80",
+   "market": "IT",
+   "category": "strike",
+   "title": {
+    "es": "Autista Amt aggredito al capolinea: scatta lo sciopero immediato",
+    "en": "Autista Amt aggredito al capolinea: scatta lo sciopero immediato"
+   },
+   "note": {
+    "es": "Noticia en 12 medios. Titular original; abre la noticia para ver el detalle.",
+    "en": "Covered by 12 outlets. Original headline; open the story for details."
+   },
+   "source": "GenovaToday",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9BaHkwX1RVRFp3TUd3OWNTTmg5VGhFajdTRENjYnQ0X05scm5RWUliVzJuQnFWMHFEaVllNE9TSlhTYm54TGs1dWpnMnVPU3UyN2w0V00xaHoyX29hNGFJSHRZS1JXTVBlWFhVRXNZVjNORUxEWEZLbg?oc=5",
+   "publishedAt": "2026-12-11T15:26:06.000Z",
+   "original": true,
+   "sample": false
+  },
+  {
+   "id": "NL-737d56c97100",
+   "market": "NL",
+   "category": "election",
+   "title": {
+    "es": "Weert zoekt stemmentellers voor verkiezingen Provinciale Staten en waterschappen",
+    "en": "Weert zoekt stemmentellers voor verkiezingen Provinciale Staten en waterschappen"
+   },
+   "note": {
+    "es": "Noticia en 3 medios. Titular original; abre la noticia para ver el detalle.",
+    "en": "Covered by 3 outlets. Original headline; open the story for details."
+   },
+   "source": "AD.nl",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZkI4NkhuOXdfdjRmblRlYmc2QjBXNGp0TnJrUE1nTFV2THUwS3VTTFg2T2VZYWcycGprXzV5OHBZeHJFazJQVGVJVkx0QldZODNpRkFNQUg5U3BsWDNKclJvOXMzQWY0R0tmSDg3RFl1b2JuX284OUJtbnpnQWtRa3I2REI2YTNVQWtFYV9qV3dlcGRTRVdDUlhta2V5Ql82MlNZc3BwdlkwZEdJWWJGcGlnVVk?oc=5",
+   "publishedAt": "2026-12-10T12:30:00.000Z",
+   "original": true,
+   "sample": false
+  },
+  {
+   "id": "PL-fbe38f08d5a6",
+   "market": "PL",
+   "category": "weather",
+   "title": {
+    "es": "Aviso naranja por viento fuerte en 2 zonas de Polonia",
+    "en": "Orange warning for strong winds in 2 areas of Poland"
+   },
+   "note": {
+    "es": "Revisa piezas de exterior en la zona y prevé posibles retrasos.",
+    "en": "Review outdoor content in the area and allow for possible delays."
+   },
+   "source": "MeteoAlarm",
+   "url": "https://meteoalarm.org",
+   "publishedAt": "2026-12-11T21:00:00.000Z",
+   "sample": false
+  },
+  {
+   "id": "PT-cb2bc0430972",
+   "market": "PT",
+   "category": "strike",
+   "title": {
+    "es": "Tripulantes de cabine da easyJet convocam greve de cinco dias",
+    "en": "Tripulantes de cabine da easyJet convocam greve de cinco dias"
+   },
+   "note": {
+    "es": "Noticia en 22 medios. Titular original; abre la noticia para ver el detalle.",
+    "en": "Covered by 22 outlets. Original headline; open the story for details."
+   },
+   "source": "RTP",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOd0FmbDZ1ZWNKZHlCUWRwWmJ5VFBEeHRXM0M4SnhHbmVhVG1TMGFJMGdzaTQ5V1hyR052clFDczhVQkx2ZFJEVVQ2bDNMOW11TWpPcW95VldVSmVaakF3ZkFqQVc3VEFXb21HeXpuemduaHNOcG55VWY3d2JDR1k5OWsxVUdJdy11QlMyNGhhUkFLQ3B3Rmc4YVVXSDJxeFpKOUxUMWNYOA?oc=5",
+   "publishedAt": "2026-12-11T17:25:34.000Z",
+   "original": true,
+   "sample": false
+  },
+  {
+   "id": "RO-64fc843eb60a",
+   "market": "RO",
+   "category": "mourning",
+   "title": {
+    "es": "Doliu în învățământul vrâncean. A încetat din viață profesorul Tudor Treștioreanu",
+    "en": "Doliu în învățământul vrâncean. A încetat din viață profesorul Tudor Treștioreanu"
+   },
+   "note": {
+    "es": "Noticia en 10 medios. Titular original; abre la noticia para ver el detalle.",
+    "en": "Covered by 10 outlets. Original headline; open the story for details."
+   },
+   "source": "Monitorul de Vrancea",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQVW5vNkQ4dE8yRTJTVWx4Vi1lLXEtaGVVUlcyNUlXd1JvN2pXbTM2ZmwyTTNqZ1hWT3UyMy1RNE5QM3pWVC1ZeWZreHN1T3JfZ3c0MExIWlhHU3dyaG5XbmJZTWVtZjlsQ0tlRXV5QXpOZ191dzdxX0k4WWxBWjVaSlp0eUNtMlpXTnRCbFpQRnhKR1Niei1oNXk1ZDNwRF84TWE0?oc=5",
+   "publishedAt": "2026-12-10T22:00:00.000Z",
+   "original": true,
+   "sample": false
+  },
+  {
+   "id": "RS-d2db04c4a373",
+   "market": "RS",
+   "category": "election",
+   "title": {
+    "es": "Vučić: Za nas izbori 27. decembra ne postoje, prva pobeda da što manje ljudi izađe",
+    "en": "Vučić: Za nas izbori 27. decembra ne postoje, prva pobeda da što manje ljudi izađe"
+   },
+   "note": {
+    "es": "Noticia en 8 medios. Titular original; abre la noticia para ver el detalle.",
+    "en": "Covered by 8 outlets. Original headline; open the story for details."
+   },
+   "source": "tanjug.rs",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPMjJIbm9KUFdUS3Bnb1ZzUlNjb29ieXlnc3BPaDk0bTBpbmRSVldabHBHMUxlZGhlNHJFMmNFR1hHNjhoelduNDFoZXlpd0NuTW85a3hod3ZwWUprSVNiMGVoNzhfaVdNcWF6VjJXT05hYlNMeGVFU01yal9KeEJFTTBPeXI1RHZfMlh3b2N4NXhDOW5RMGstQ0FybG1EVHlCcTM1WEtGN2VKZUJMaEtHRnc4aFJjY0tRTlp2c3hwU3dlVkdQbXdiNw?oc=5",
+   "publishedAt": "2026-12-11T16:54:00.000Z",
+   "original": true,
+   "sample": false
+  },
+  {
+   "id": "SK-29080642bb9b",
+   "market": "SK",
+   "category": "weather",
+   "title": {
+    "es": "Aviso naranja por nieve y hielo en 13 zonas de Eslovaquia",
+    "en": "Orange warning for snow and ice in 13 areas of Slovakia"
+   },
+   "note": {
+    "es": "Revisa piezas de exterior en la zona y prevé posibles retrasos.",
+    "en": "Review outdoor content in the area and allow for possible delays."
+   },
+   "source": "MeteoAlarm",
+   "url": "https://meteoalarm.org",
+   "publishedAt": "2026-12-11T05:00:00.000Z",
+   "sample": false
+  },
+  {
+   "id": "ES-f6e09354fca3",
+   "market": "ES",
+   "category": "strike",
+   "title": {
+    "es": "CCOO mantiene la huelga de transporte en diciembre y avanza hacia la indefinida de no conseguir la jubilación anticipada",
+    "en": "CCOO mantiene la huelga de transporte en diciembre y avanza hacia la indefinida de no conseguir la jubilación anticipada"
+   },
+   "note": {
+    "es": "Noticia en 6 medios. Titular original; abre la noticia para ver el detalle.",
+    "en": "Covered by 6 outlets. Original headline; open the story for details."
+   },
+   "source": "Ruta del Transporte",
+   "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOdWpCb1RsR21INUJVM2ZTRUJ2Z2dDVzJ1QkNSZG1jeGhjTjRTOHRCak9yTFZfZXlVYWQteHVaanBPcHVId21KYWFRNFk4amYzU2hkVE91ZnhmU01SalRYMXh0VmNkUXVDaVE4bHZnbU1oOFlNTzNtWEQwM1lJR2ZMZmsyVHoxU1M0VTBoREROZ2R4aWFCVE01elphSjNwRWNtaXVTMFlEeWtHLTljQnIyb1hBY2RqSEZ1blFLZnhiM1JxVEtOZ3hRM01BNkRxYVN0M1BCOXFOZEJFLU9nbGpKRGN5M20wZ0d1MkVpVjhiT245YWJVUE1ZYkRZZ2FMRkhiUTZHd1E3a0tMY00?oc=5",
+   "publishedAt": "2026-12-11T13:00:50.000Z",
+   "original": true,
+   "sample": false
+  },
+  {
+   "id": "UA-80f64c849553",
+   "market": "UA",
+   "category": "election",
+   "title": {
+    "es": "Зеленський зробив заяву про президентські вибори",
+    "en": "Зеленський зробив заяву про президентські вибори"
+   },
+   "note": {
+    "es": "Noticia en 12 medios. Titular original; abre la noticia para ver el detalle.",
+    "en": "Covered by 12 outlets. Original headline; open the story for details."
+   },
+   "source": "Korrespondent.net",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMWFLU1lJMWdTcU1HZ1BkenZpMWFCcFVvNGs5SzFITkhZWVNhT2RjSDB1MmM5djRuZmdhbzEtd1ZtUHZ3T2o0cWFmQzJTUGs5aHdTZlF5RF9adkNXUnl3MUlTRUJ5c3lVVVNKOVhIX3cwMjdKZThqakxJUTFHS0V6Y1RGU0RoRUhpdWdnaWxfYUMwTFpLd0k00gGSAUFVX3lxTE11WHdKdFpES0VmeHFMSmtTc1BDeFFiSHdiN055cUdCamZncURqVUoyTjFxTDVSTFIzbW14WFBPZk9YVXJMZWk0bVhFUHZmNzZ3Qk1PVFgyUEctbEdmMENHRXVmUmZKc2E0eHpMTkFoNnpaQlRTZ3d2OEFmQVBKVkFJSk9yT2F4UGpic21vVTNhVlJR?oc=5",
+   "publishedAt": "2026-12-11T07:22:00.000Z",
+   "original": true,
+   "sample": false
+  }
+ ]
+}
