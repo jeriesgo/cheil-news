@@ -1,0 +1,484 @@
+{
+ "version": 1,
+ "generatedAt": "2026-12-19T05:05:53.629Z",
+ "mode": "free",
+ "model": "free",
+ "markets": [
+  "AL",
+  "AT",
+  "BE",
+  "BA",
+  "BG",
+  "HR",
+  "CZ",
+  "DK",
+  "EE",
+  "FI",
+  "FR",
+  "DE",
+  "GR",
+  "HU",
+  "IE",
+  "IT",
+  "LV",
+  "LT",
+  "MK",
+  "NL",
+  "NO",
+  "PL",
+  "PT",
+  "RO",
+  "RS",
+  "SK",
+  "SI",
+  "ES",
+  "SE",
+  "CH",
+  "UA",
+  "UK"
+ ],
+ "items": [
+  {
+   "id": "BE-78311b1180d5",
+   "market": "BE",
+   "category": "election",
+   "title": {
+    "es": "Bart De Wever ouvre la voie à de nouvelles élections : quand pourraient-elles être organisées",
+    "en": "Bart De Wever ouvre la voie à de nouvelles élections : quand pourraient-elles être organisées"
+   },
+   "note": {
+    "es": "Noticia en 18 medios. Titular original; abre la noticia para ver el detalle.",
+    "en": "Covered by 18 outlets. Original headline; open the story for details."
+   },
+   "source": "RTBF",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMWQ5SW1TMFVCT1VYQ2xEejJoSzdjb1JldHVHNnZvZFN5YlhUaTQzbE9ReGJTZ3FuRi1qd1RRR2RoM1BqVkJYblhBWS1pZDE1dF9kWDI3S25ZN1JMZjh1N3NRZHdoc0RFYXNpWHdXelJ4Q0tXN3plVWFFSF90LXdMaUd2dVE0MnlmanNtZmNnQnU4c0JIcXQySDdxRXowRF82d2QteTEtdE51UTUwVWFkTmRLcDNTY3gxcmZpZjNnZk8xWmM?oc=5",
+   "publishedAt": "2026-12-18T19:45:00.000Z",
+   "original": true,
+   "sample": false
+  },
+  {
+   "id": "BA-57784cee6a03",
+   "market": "BA",
+   "category": "weather",
+   "title": {
+    "es": "Aviso naranja por viento fuerte en 6 zonas de Bosnia",
+    "en": "Orange warning for strong winds in 6 areas of Bosnia"
+   },
+   "note": {
+    "es": "Revisa piezas de exterior en la zona y prevé posibles retrasos.",
+    "en": "Review outdoor content in the area and allow for possible delays."
+   },
+   "source": "MeteoAlarm",
+   "url": "https://meteoalarm.org",
+   "publishedAt": "2026-12-19T05:04:33.513Z",
+   "sample": false
+  },
+  {
+   "id": "BG-8fe846e6c73d",
+   "market": "BG",
+   "category": "strike",
+   "title": {
+    "es": "Гръцките моряци отмениха обявената стачка преди Коледа",
+    "en": "Гръцките моряци отмениха обявената стачка преди Коледа"
+   },
+   "note": {
+    "es": "Noticia en 6 medios. Titular original; abre la noticia para ver el detalle.",
+    "en": "Covered by 6 outlets. Original headline; open the story for details."
+   },
+   "source": "БНР Новини",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQNXpBamdMejlISk1vTkNZdXlRNFVCb0Noc3AzLUhlcmhSblBoNmlTdTdNVlM0MnRFYTAtVEpCcmpyYi1XbDdldUVfYkdlS20xTERFZlZnVDhCckMzWWE1N0pmQlFQNDdFZ21SdGNPRFZqWll3SlVtc0xVYy1YWWt2dks2YzhRZ2h1SnJITVpuTU9ac3VmMmZlUkljNU9HLTVF?oc=5",
+   "publishedAt": "2026-12-18T08:23:57.000Z",
+   "original": true,
+   "sample": false
+  },
+  {
+   "id": "HR-88d7fdbb440a",
+   "market": "HR",
+   "category": "weather",
+   "title": {
+    "es": "Aviso naranja por viento fuerte en 3 zonas de Croacia",
+    "en": "Orange warning for strong winds in 3 areas of Croatia"
+   },
+   "note": {
+    "es": "Revisa piezas de exterior en la zona y prevé posibles retrasos.",
+    "en": "Review outdoor content in the area and allow for possible delays."
+   },
+   "source": "MeteoAlarm",
+   "url": "https://meteoalarm.org",
+   "publishedAt": "2026-12-19T05:04:33.513Z",
+   "sample": false
+  },
+  {
+   "id": "CZ-e4e42cdeb9cf",
+   "market": "CZ",
+   "category": "election",
+   "title": {
+    "es": "Kandidáti Újezd pod Troskami – Komunální volby 2026",
+    "en": "Kandidáti Újezd pod Troskami – Komunální volby 2026"
+   },
+   "note": {
+    "es": "Noticia en 8 medios. Titular original; abre la noticia para ver el detalle.",
+    "en": "Covered by 8 outlets. Original headline; open the story for details."
+   },
+   "source": "Jičínský deník",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQXlMeC1VdkFSNV9FcEh2WVR1UEI4cHJ2cXc3MkNpRVpHcnBjS1pYdXNEWVNnTDBTd19TalpIbEpvZlVYMktMYXVFTEtwcU5fcUV3czllZzdLZUw0cDBKNjBYbDJZVzVyU0pDWW5OTHhyUGpKTy1laC1OaDdjYTRaUHpEZ1Z4OUZzSm9wTTFmeWp6MDkyeC1zeA?oc=5",
+   "publishedAt": "2026-12-17T16:19:57.000Z",
+   "original": true,
+   "sample": false
+  },
+  {
+   "id": "FR-290c4f224ff5",
+   "market": "FR",
+   "category": "election",
+   "title": {
+    "es": "Élections professionelles à Stellantis Sochaux : la CFE-CGC reste le premier syndicat, la CGT recule fortement",
+    "en": "Élections professionelles à Stellantis Sochaux : la CFE-CGC reste le premier syndicat, la CGT recule fortement"
+   },
+   "note": {
+    "es": "Noticia en 4 medios. Titular original; abre la noticia para ver el detalle.",
+    "en": "Covered by 4 outlets. Original headline; open the story for details."
+   },
+   "source": "ici.fr",
+   "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOUXI2bU15aHpDX0RrdFQzbHpjWnpVb0tuV01FbE1aTnFVWjRVWGhXbHlFelFZYnFVMV91TmJuTzVaZmlUSm9KUW1TSnNXZFFqaVRQc1ZOQjRBZnlFR0ZwWXNpVzFaVHBjcENMWUR0U25aaV82V0JFYTFxZVB6U0xZWTJyWE9ZLUJ0TXpYY3ViYVFteExzRXhTeFBfNE9HcGlMNDJZZEVGNTdvMXJ0a2tHLVVCOVFLUEVpVkxaRjE2aVVOLXVpZHFxbnV6QkJYOWFNV0tqbkhvSkpHZnFXVUJCS3Y3R1JiLVVpTUxVMnh2QTU4TmZZdDkyTndxSkxwQ3dfamxkQ1J3?oc=5",
+   "publishedAt": "2026-12-18T18:18:41.000Z",
+   "original": true,
+   "sample": false
+  },
+  {
+   "id": "GR-8a0e3a431f59",
+   "market": "GR",
+   "category": "election",
+   "title": {
+    "es": "Bloomberg: Το ενδεχόμενο να μην είναι υποψήφιος στις προεδρικές εκλογές των ΗΠΑ εξετάζει ο Ρούμπιο",
+    "en": "Bloomberg: Το ενδεχόμενο να μην είναι υποψήφιος στις προεδρικές εκλογές των ΗΠΑ εξετάζει ο Ρούμπιο"
+   },
+   "note": {
+    "es": "Noticia en 20 medios. Titular original; abre la noticia para ver el detalle.",
+    "en": "Covered by 20 outlets. Original headline; open the story for details."
+   },
+   "source": "Liberal.gr",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQX0dHZnNhUDZUNXpPVXNSVVFBQzN4cURERE1GZkdJanVmLTRIeUtVMllMVF9KU3FnWFliWDdNMHF2VHEwdFdyeXkyQXZJWm5EckNweDNUU3FhaEZyYVhublhma1JBSEtHZjRtYWJtbDFPS1lRYnZ2TVVDMkYyNlFBRVRPa3pLNDk4YmpxNko2WFNsZ2FXTVA0QjhJZnVLdVdyQ0s5bVBLUE5HZTRKZVNzVC1MdTJqQdIBuwFBVV95cUxPZXdMNU9Lb2VqYlU0Sjh4V3NPTzgwY0JETjVSRXJLVGRORFRfREJGTFB0TU5ueVgzOUQ0VHBqd1cycFhTZGVodW1ZU3lleDlhb2ZoNHJHQ3hFRy1fM2o4aEV0MlFMNXFJVDktemFfeXVHRml3aTJuUVd4SENuSlU5aXhQU3ZFNXNxUDk1UHF2V0c3MklKc1ZlLXc0TGJrZ09NNkZFVHVOUUctR3FOUmJsVGhmLWppYXp5Ymhj?oc=5",
+   "publishedAt": "2026-12-18T16:36:21.000Z",
+   "original": true,
+   "sample": false
+  },
+  {
+   "id": "HU-a529d0e79ab3",
+   "market": "HU",
+   "category": "election",
+   "title": {
+    "es": "Deutsch Tamás: 2030 előtt jöhet a következő választás!",
+    "en": "Deutsch Tamás: 2030 előtt jöhet a következő választás!"
+   },
+   "note": {
+    "es": "Noticia en 3 medios. Titular original; abre la noticia para ver el detalle.",
+    "en": "Covered by 3 outlets. Original headline; open the story for details."
+   },
+   "source": "Növekedés.hu",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZmJIRWctNnlXM2tWWk9aeDVlNHpsLUhQWXdIeWZlMkVKQ01heVpGa0FGbldDSm45QXRmYm54TDhpMjNBblUySUxQTWQwUng1eTRKOGxLLVR5RmFGZjR1Zk5OOFdwUmdxRzk2M3JmcThaM09EY3ktRE5RdjdpWnhPTGpjY01BQQ?oc=5",
+   "publishedAt": "2026-12-17T15:34:45.000Z",
+   "original": true,
+   "sample": false
+  },
+  {
+   "id": "IE-722738165519",
+   "market": "IE",
+   "category": "strike",
+   "title": {
+    "es": "Union says 'Christmas saved' after strikes suspended",
+    "en": "Union says 'Christmas saved' after strikes suspended"
+   },
+   "note": {
+    "es": "Noticia en 21 medios. Titular original; abre la noticia para ver el detalle.",
+    "en": "Covered by 21 outlets. Original headline; open the story for details."
+   },
+   "source": "RTE.ie",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE44b1l0UXE0Qzk0MnBXa05mVHJiLVJfUEI4a2k4TDRzWG1JcVJqUW53bGhoaURSZVF2Q3MyVEdMZy1sOVowM01Zdl85RS1sOUk2VjZTZ1JVRnhRcWtEb1hrdGtOWE9SbXlhUC1hdWJPV1VwczM0b0E?oc=5",
+   "publishedAt": "2026-12-18T12:55:50.000Z",
+   "original": true,
+   "sample": false
+  },
+  {
+   "id": "IT-88d7fdbb440a",
+   "market": "IT",
+   "category": "weather",
+   "title": {
+    "es": "Aviso naranja por viento fuerte en 8 zonas de Italia",
+    "en": "Orange warning for strong winds in 8 areas of Italy"
+   },
+   "note": {
+    "es": "Revisa piezas de exterior en la zona y prevé posibles retrasos.",
+    "en": "Review outdoor content in the area and allow for possible delays."
+   },
+   "source": "MeteoAlarm",
+   "url": "https://meteoalarm.org",
+   "publishedAt": "2026-12-19T05:04:33.513Z",
+   "sample": false
+  },
+  {
+   "id": "IT-187d521280b0",
+   "market": "IT",
+   "category": "strike",
+   "title": {
+    "es": "Sciopero oggi 18 dicembre, da autotrasporti alla scuola: chi si ferma",
+    "en": "Sciopero oggi 18 dicembre, da autotrasporti alla scuola: chi si ferma"
+   },
+   "note": {
+    "es": "Noticia en 12 medios. Titular original; abre la noticia para ver el detalle.",
+    "en": "Covered by 12 outlets. Original headline; open the story for details."
+   },
+   "source": "Sky TG24",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQM3M5b1ctTTdrYWFzRXZiZVhMOTlxaGYtaGUxVVBtZkQwN1JMSVBiTGhHcTV2WVY4d2d2cGFQRkZxZGRCZHlYVTAtalJVaGdmZFFHOWJHVWRjRmhsSFUxTE9xd2RZaG1ROHNDdG9aWE0wZGllcG9YdkJ0REVqaUVFWXZ3R2tETlFlQVpOWl9n?oc=5",
+   "publishedAt": "2026-12-18T08:18:37.000Z",
+   "original": true,
+   "sample": false
+  },
+  {
+   "id": "LT-790561d59b00",
+   "market": "LT",
+   "category": "election",
+   "title": {
+    "es": "Savivaldos rinkimuose dalyvaus beveik 1,8 tūkst. TS-LKD kandidatų",
+    "en": "Savivaldos rinkimuose dalyvaus beveik 1,8 tūkst. TS-LKD kandidatų"
+   },
+   "note": {
+    "es": "Noticia en 3 medios. Titular original; abre la noticia para ver el detalle.",
+    "en": "Covered by 3 outlets. Original headline; open the story for details."
+   },
+   "source": "Delfi",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNa1RKTUE1S1RYdXZ6RTMyU25FWmR4TVdqMldNWERVV1JsamZybjVpNE11VjU2WXprQk5NNXlTX09TTjFHSS1jNHZVazdSM3NEWWoxUlhFMlhCU2pXdjEzdnh2LWlOYTQxUmZKWVpWUnloU1dwVGNFOHpiZFdCb3VhYkY5X2pFVXB2MXo2aFNuU0JlU3NVMGhMMXYwOTU0RVZGaGUtUmpaM0t6ZGJxSWZYWmNvYWw?oc=5",
+   "publishedAt": "2026-12-17T13:52:58.000Z",
+   "original": true,
+   "sample": false
+  },
+  {
+   "id": "NL-1d783f058b24",
+   "market": "NL",
+   "category": "election",
+   "title": {
+    "es": "In België dringen nieuwe verkiezingen zich op, zegt premier De Wever voorzichtig na regeringsval",
+    "en": "In België dringen nieuwe verkiezingen zich op, zegt premier De Wever voorzichtig na regeringsval"
+   },
+   "note": {
+    "es": "Noticia en 7 medios. Titular original; abre la noticia para ver el detalle.",
+    "en": "Covered by 7 outlets. Original headline; open the story for details."
+   },
+   "source": "NRC - Nieuws, achtergronden en onderzoeksjournalistiek",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOOTNGM3NFWUhUeGppTk12d1M0VVd2OUg2VnJrd0YwdkN4dG40S3IyNkFJWllZRlZKV2ZpTW9TRUdycEtKbmowOEc2SlNURHJpSXA2OEw3TU1RMHZxV2stS0d3VmtXSDZ1V3I5bEhWSmZaVkQwbGZGWnc5X3cyYjd0eUdWcjNXUFpLWUUzaG1YTGpyXzkzUHpUUmR0NGdmZ1JRbzhiZzZGV0hWTW9OM0FBQWlSdUw5QmhfekZicGFpYWctR3NSeTE4RTk3U3RZWUpwM1lsNFhsRkI?oc=5",
+   "publishedAt": "2026-12-17T19:33:46.000Z",
+   "original": true,
+   "sample": false
+  },
+  {
+   "id": "NO-7397246d2d15",
+   "market": "NO",
+   "category": "strike",
+   "title": {
+    "es": "Barnehagestreiken trappes opp: 216 nye ansatte ut i streik på nyåret",
+    "en": "Barnehagestreiken trappes opp: 216 nye ansatte ut i streik på nyåret"
+   },
+   "note": {
+    "es": "Noticia en 6 medios. Titular original; abre la noticia para ver el detalle.",
+    "en": "Covered by 6 outlets. Original headline; open the story for details."
+   },
+   "source": "Fagforbundet",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQW5HV0lmbFEtN3VtbkpVT0tOWW12LUNWbHc5d1NvUkRFTGtyZDJiS2FQcG1oNllsTE1lNGNGTFQ1MXQwdVdHT1RZbW93ZXdFRUt5a0YtTlBoWlFoeXA5dnhmdTBzR0RkNU9HTHpyUlRDNXhHLThYeUFTdmp0aEdJU2ItWjhHelRtNE9yNVEtcms2ajNkMU8yRmEybkhicVFnX185b2VDRUI?oc=5",
+   "publishedAt": "2026-12-17T13:57:48.000Z",
+   "original": true,
+   "sample": false
+  },
+  {
+   "id": "PL-3eedcb1c3855",
+   "market": "PL",
+   "category": "strike",
+   "title": {
+    "es": "Strajk w Dino tuż przed świętami? Resort pracy dał zielone światło",
+    "en": "Strajk w Dino tuż przed świętami? Resort pracy dał zielone światło"
+   },
+   "note": {
+    "es": "Noticia en 18 medios. Titular original; abre la noticia para ver el detalle.",
+    "en": "Covered by 18 outlets. Original headline; open the story for details."
+   },
+   "source": "RMF24",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTEdZT0FxdFBBQUs5czBCZ2YxWV9RR0tkVjE4YnhCd0lPcVBTakE5T2p3MjRkVE1JVjFBR0Izc0huREJSR2pseG95Y0oycHJCVWwzTWpDY2N6UEtVTXdaZXhSY2NzQnM3VHhaZGtXMl9tQm5hQ3NPTkt1Q3FvX2lIZVFOUEdCUWNYQ21KMl96VmdTS2cyMDYtSTVRWnY5T04tWEdBelVTOVltVGFHZjRGandR?oc=5",
+   "publishedAt": "2026-12-18T14:19:00.000Z",
+   "original": true,
+   "sample": false
+  },
+  {
+   "id": "PT-c897feb35d92",
+   "market": "PT",
+   "category": "weather",
+   "title": {
+    "es": "Aviso rojo por temporal costero en 10 zonas de Portugal",
+    "en": "Red warning for coastal storms in 10 areas of Portugal"
+   },
+   "note": {
+    "es": "Pausa mensajes alegres o de exterior en la zona y prevé retrasos en entregas.",
+    "en": "Pause upbeat or outdoor messaging in the area and expect delivery delays."
+   },
+   "source": "MeteoAlarm",
+   "url": "https://meteoalarm.org",
+   "publishedAt": "2026-12-19T05:04:33.513Z",
+   "sample": false
+  },
+  {
+   "id": "PT-b4a5e677d768",
+   "market": "PT",
+   "category": "strike",
+   "title": {
+    "es": "Greve dos maquinistas da CP suprime 81,7% dos comboios até às 19:00",
+    "en": "Greve dos maquinistas da CP suprime 81,7% dos comboios até às 19:00"
+   },
+   "note": {
+    "es": "Noticia en 15 medios. Titular original; abre la noticia para ver el detalle.",
+    "en": "Covered by 15 outlets. Original headline; open the story for details."
+   },
+   "source": "Lusa",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUHFRREJTUWppcHEtblR1RG93Z3FfWW5kdkh2RndHWjRkXzh6eWdVa2pBWUNwaW05Mi16amRpZzJlaWx2a3IydEJRaWRpRmpRSXBvUzl5eFZCbWpnNWtpMmV0c2JQWnY0Q096emhrRE9MN2V1bVV4UEppdzFTWjN1M25aUHlRaDhWZUI2ZHI3QmIzeUZCNmJCbVFFMS1oMjdoSEtTd2Q0OUZCOHhST0J2RksyZw?oc=5",
+   "publishedAt": "2026-12-18T19:43:00.000Z",
+   "original": true,
+   "sample": false
+  },
+  {
+   "id": "RO-81e0e7f9ce5d",
+   "market": "RO",
+   "category": "strike",
+   "title": {
+    "es": "Portugalia: Grevă a mecanicilor de locomotive până pe 1 ianuarie",
+    "en": "Portugalia: Grevă a mecanicilor de locomotive până pe 1 ianuarie"
+   },
+   "note": {
+    "es": "Noticia en 19 medios. Titular original; abre la noticia para ver el detalle.",
+    "en": "Covered by 19 outlets. Original headline; open the story for details."
+   },
+   "source": "romania-actualitati.ro",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQeC1kN2tBU0xGRGlHQVU3dUU2YmNpUTFlN2RiSXk0aFM0b3dIN2xrS2NsaGdjVjZyN2dGekZjSHpldkxLUkJOMDBxc2hsRTdjQ3o2T1IwU3Q4Szllb0ViWEZ1VUFscW1HZmwyQkp3eXZidGhYWUtmUEFPS0Z0ckE0ZWEzdUZsNnVfbndGWGhiQ2hlTkZQZmdadzV1bGU5NEc5UVZnVUR4MjMtVXRBeklIVHNKRGlmM0hNTVE?oc=5",
+   "publishedAt": "2026-12-18T14:19:07.000Z",
+   "original": true,
+   "sample": false
+  },
+  {
+   "id": "SK-17e3a6637fa2",
+   "market": "SK",
+   "category": "weather",
+   "title": {
+    "es": "Aviso naranja por viento fuerte en 11 zonas de Eslovaquia",
+    "en": "Orange warning for strong winds in 11 areas of Slovakia"
+   },
+   "note": {
+    "es": "Revisa piezas de exterior en la zona y prevé posibles retrasos.",
+    "en": "Review outdoor content in the area and allow for possible delays."
+   },
+   "source": "MeteoAlarm",
+   "url": "https://meteoalarm.org",
+   "publishedAt": "2026-12-18T07:00:00.000Z",
+   "sample": false
+  },
+  {
+   "id": "SK-84a956c60c1d",
+   "market": "SK",
+   "category": "election",
+   "title": {
+    "es": "Voľby do Národnej rady by v decembri vyhrala koalícia Progresívne Slovensko a Demokrati pred stranou Smer-SD a hnutím Slovensko.",
+    "en": "Voľby do Národnej rady by v decembri vyhrala koalícia Progresívne Slovensko a Demokrati pred stranou Smer-SD a hnutím Slovensko."
+   },
+   "note": {
+    "es": "Noticia en 5 medios. Titular original; abre la noticia para ver el detalle.",
+    "en": "Covered by 5 outlets. Original headline; open the story for details."
+   },
+   "source": "STVR",
+   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOT2hNU1owRXNmS2xRWEdJc3Q5cEZuRUluclk0cDBweFRzRnZ5RndidV83NXRNMzBoYnZQdFpVNHZPYnYwcmU3QWMzMG9iVHgxVUhId3JNZ3hRVFM5SmpYV3VHM0FreldBcHZIOXJZZ1l5RjM3WVV5S2twRDlVOEM5SmFxWG15NGZqQ3VJOGlacXoyM2RERnRXeUtPQW8wb0pKYm5xemZzNmw4UzFDX2xuTXBjb2tpc1NqVEVLYnA5Z05jUDVhX01lcjVMWUdxOEo0ek1qR1p6cmFUNXlvdGxnVzNUYUFoa0tUUHQ1RjMxTXBpb2FfeFNXLXN6dV8?oc=5",
+   "publishedAt": "2026-12-18T18:29:13.000Z",
+   "original": true,
+   "sample": false
+  },
+  {
+   "id": "SI-c1c8f680038e",
+   "market": "SI",
+   "category": "weather",
+   "title": {
+    "es": "Aviso naranja por lluvias intensas en Slovenia / North-West",
+    "en": "Orange warning for heavy rain in Slovenia / North-West"
+   },
+   "note": {
+    "es": "Revisa piezas de exterior en la zona y prevé posibles retrasos.",
+    "en": "Review outdoor content in the area and allow for possible delays."
+   },
+   "source": "MeteoAlarm",
+   "url": "https://meteoalarm.org",
+   "publishedAt": "2026-12-19T05:04:33.513Z",
+   "sample": false
+  },
+  {
+   "id": "ES-c897feb35d92",
+   "market": "ES",
+   "category": "weather",
+   "title": {
+    "es": "Aviso rojo por temporal costero en 11 zonas de España",
+    "en": "Red warning for coastal storms in 11 areas of Spain"
+   },
+   "note": {
+    "es": "Pausa mensajes alegres o de exterior en la zona y prevé retrasos en entregas.",
+    "en": "Pause upbeat or outdoor messaging in the area and expect delivery delays."
+   },
+   "source": "MeteoAlarm",
+   "url": "https://meteoalarm.org",
+   "publishedAt": "2026-12-19T05:04:33.513Z",
+   "sample": false
+  },
+  {
+   "id": "ES-ae4380445d2e",
+   "market": "ES",
+   "category": "election",
+   "title": {
+    "es": "Resultados Elecciones Generales 2026 en Almedinilla | 29N",
+    "en": "Resultados Elecciones Generales 2026 en Almedinilla | 29N"
+   },
+   "note": {
+    "es": "Noticia en 9 medios. Titular original; abre la noticia para ver el detalle.",
+    "en": "Covered by 9 outlets. Original headline; open the story for details."
+   },
+   "source": "Ideal",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNay1iOHJFeUhpRWxacEVHS296VF9mTDRfU2hOMVlRU1NRYjRTSm15SUVLd2hLRE5XZjZVWl9aR2R0X0xQajR2Zm9uMXkzUDNpZEwzOXI2NzdtVXNidkQyeU4tZzF6eUo4QTRNTXhoaGVtMWJXbGd3bi1qNGtaQ2xkYU5zUVhjTXVZd0UxV3RWNGo?oc=5",
+   "publishedAt": "2026-12-19T03:19:31.000Z",
+   "original": true,
+   "sample": false
+  },
+  {
+   "id": "UA-1a4243a13d56",
+   "market": "UA",
+   "category": "election",
+   "title": {
+    "es": "Президентські вибори у США: чому Рубіо може зійти з дистанції",
+    "en": "Президентські вибори у США: чому Рубіо може зійти з дистанції"
+   },
+   "note": {
+    "es": "Noticia en 5 medios. Titular original; abre la noticia para ver el detalle.",
+    "en": "Covered by 5 outlets. Original headline; open the story for details."
+   },
+   "source": "Korrespondent.net",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPeVlaSzk1d2VKSC1kMTF2REdwUUhVeG9hTGRFUWJKVXIwY2M0bTlnLUdpMVZrbW93YlltSlNpUTY2NkhyVDVodlNBVjJqRHpfUEZRUnBEX0pEUmdLQm5vdTNUSFBtZEJqOFpBUTN3cGZBd25QMWFNRF82NVE2NllwTDhxbWNyY05uMkNVT0dDb0pWVU01MHFRT2U2a055MGV2cVhCY0pwMmFtZ9IBpwFBVV95cUxNenplcURDcHFmMnI4YUh6MGgyOVhhRklCTWRqUEJFT1dVR3h2dll2X0tJSEZHZzVhbDBmbHhBajJVUmZtWVF2cDRJNDBRb1VLZWM3cllSbjFQaUFmNmFBNkx1VlpVR2VZV3NCQ2hsdXViS2dsenliNFhNVm9WeUNJQmc5V2RMRDFBSzNxRmpRZS0tMk43T0VDTFluSkVFd2s3SDd4cm8waw?oc=5",
+   "publishedAt": "2026-12-18T15:03:00.000Z",
+   "original": true,
+   "sample": false
+  },
+  {
+   "id": "UK-b2ebba66a4b5",
+   "market": "UK",
+   "category": "weather",
+   "title": {
+    "es": "Aviso naranja por inundaciones en River Yarty from Yarcombe to Axminster",
+    "en": "Orange warning for flooding in River Yarty from Yarcombe to Axminster"
+   },
+   "note": {
+    "es": "Revisa piezas de exterior en la zona y prevé posibles retrasos.",
+    "en": "Review outdoor content in the area and allow for possible delays."
+   },
+   "source": "MeteoAlarm",
+   "url": "https://meteoalarm.org",
+   "publishedAt": "2026-12-19T03:05:58.000Z",
+   "sample": false
+  }
+ ]
+}
