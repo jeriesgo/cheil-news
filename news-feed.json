@@ -1,0 +1,432 @@
+{
+ "version": 1,
+ "generatedAt": "2026-12-26T11:13:41.969Z",
+ "mode": "free",
+ "model": "free",
+ "markets": [
+  "AL",
+  "AT",
+  "BE",
+  "BA",
+  "BG",
+  "HR",
+  "CZ",
+  "DK",
+  "EE",
+  "FI",
+  "FR",
+  "DE",
+  "GR",
+  "HU",
+  "IE",
+  "IT",
+  "LV",
+  "LT",
+  "MK",
+  "NL",
+  "NO",
+  "PL",
+  "PT",
+  "RO",
+  "RS",
+  "SK",
+  "SI",
+  "ES",
+  "SE",
+  "CH",
+  "UA",
+  "UK"
+ ],
+ "items": [
+  {
+   "id": "AT-d5839f73338f",
+   "market": "AT",
+   "category": "election",
+   "title": {
+    "es": "Nach der Wahl von Ulrich Siegmund",
+    "en": "Nach der Wahl von Ulrich Siegmund"
+   },
+   "note": {
+    "es": "Noticia en 4 medios. Titular original; abre la noticia para ver el detalle.",
+    "en": "Covered by 4 outlets. Original headline; open the story for details."
+   },
+   "source": "art-in.de",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9DMVVVeXM4LVhnaEZ6M3c4VkFSLWtDdzdUT0RQNG5CbFk0OVVrd09lOW1WZEk5VzFQSmg5RkFIV0lTaVJtcmxmUHJaVHZvUEh2U1o3VFFyS0tSUQ?oc=5",
+   "publishedAt": "2026-12-26T09:35:25.000Z",
+   "original": true,
+   "sample": false
+  },
+  {
+   "id": "BE-282a92a29473",
+   "market": "BE",
+   "category": "strike",
+   "title": {
+    "es": "Espagne : les livreurs de Glovo, Uber Eats et Just Eat en grève pour Noël et le Nouvel An",
+    "en": "Espagne : les livreurs de Glovo, Uber Eats et Just Eat en grève pour Noël et le Nouvel An"
+   },
+   "note": {
+    "es": "Noticia en 4 medios. Titular original; abre la noticia para ver el detalle.",
+    "en": "Covered by 4 outlets. Original headline; open the story for details."
+   },
+   "source": "Euronews.com",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQOGdSd19mRjBPMEpKUEdwVGl4VEFDZHF5ZDVzMFFLcko0ZV9MaXFucTBXZWhHclp1NWtqVldFblotdE5DSVA3Y0lKS1E0cjhKR29tMjc5SkgxM1dpZEx3djhmQ2M5VXlYWmJ1QkVqZHZiRldfR1FOVjZfQ3F1cUN5TmF5a2FPNGY3SHN2UkR6NHp3bFQ0VVAzS3NiZ2J1aDIzRlNTNFdTd1FIMGJBNU41Tmp3OVhvR0k1MF9WUGJ6WTk5N0E?oc=5",
+   "publishedAt": "2026-12-25T15:46:31.000Z",
+   "original": true,
+   "sample": false
+  },
+  {
+   "id": "BG-114bd986e0ed",
+   "market": "BG",
+   "category": "election",
+   "title": {
+    "es": "Ден за размисъл в съседна Сърбия преди предсрочните президентски избори",
+    "en": "Ден за размисъл в съседна Сърбия преди предсрочните президентски избори"
+   },
+   "note": {
+    "es": "Noticia en 3 medios. Titular original; abre la noticia para ver el detalle.",
+    "en": "Covered by 3 outlets. Original headline; open the story for details."
+   },
+   "source": "БНР Новини",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOT0RjWjNsaEhONi1RaVozLXhwY3pEaGZ2STVySHdMWjUtZV9sMHRqSWg3YjJLU2lpYm9tMDB3NWNpVWR3WWIyX3JJZjJPWEFWdFNiRjZuR1IzNnExc3Bzckh3WGY5TktjY0ZVcUtKRjdPbW1jaWZlZnVQdlVOSUpORVNHMEdLUjFqRUJYS3Ntc3E0blRjakJ6a1JHaWxQQUJNMWpzdmNIQnFkdWhzNTE4cmdXUQ?oc=5",
+   "publishedAt": "2026-12-26T05:14:56.000Z",
+   "original": true,
+   "sample": false
+  },
+  {
+   "id": "HR-57759fd81dc5",
+   "market": "HR",
+   "category": "weather",
+   "title": {
+    "es": "Aviso naranja por viento fuerte en Velebit channel region",
+    "en": "Orange warning for strong winds in Velebit channel region"
+   },
+   "note": {
+    "es": "Revisa piezas de exterior en la zona y prevé posibles retrasos.",
+    "en": "Review outdoor content in the area and allow for possible delays."
+   },
+   "source": "MeteoAlarm",
+   "url": "https://meteoalarm.org",
+   "publishedAt": "2026-12-26T11:12:24.303Z",
+   "sample": false
+  },
+  {
+   "id": "CZ-72557c14b158",
+   "market": "CZ",
+   "category": "election",
+   "title": {
+    "es": "ZA LEPŠÍ OBEC v obci Vlastiboř: Kandidáti – Komunální volby 2026",
+    "en": "ZA LEPŠÍ OBEC v obci Vlastiboř: Kandidáti – Komunální volby 2026"
+   },
+   "note": {
+    "es": "Noticia en 9 medios. Titular original; abre la noticia para ver el detalle.",
+    "en": "Covered by 9 outlets. Original headline; open the story for details."
+   },
+   "source": "Jablonecký deník",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTnFLSmVpd0stZ1M0aERQd0hRbVRoZEZYcUtoSl9UZGpuU3FXMy1rZFdrZU5hS3pFTzJacWEzZi1rSU1mWkxyRmYxbWJ4cHR4ZFQtTUtQR3lvQmg3OFU1MmVXMi1DZjhnMi1WLVJ2Qi1yb3B1QXVyN2hUR2ZYME81ellRUmVQbnNia0lIbE45WURxRTNfZ0lwZmtpX05lemxZNTdESVlhaw?oc=5",
+   "publishedAt": "2026-12-26T02:56:14.000Z",
+   "original": true,
+   "sample": false
+  },
+  {
+   "id": "FI-e269842614d7",
+   "market": "FI",
+   "category": "weather",
+   "title": {
+    "es": "Aviso naranja por temporal costero en Pohjois-Itämeren itäosa",
+    "en": "Orange warning for coastal storms in Pohjois-Itämeren itäosa"
+   },
+   "note": {
+    "es": "Revisa piezas de exterior en la zona y prevé posibles retrasos.",
+    "en": "Review outdoor content in the area and allow for possible delays."
+   },
+   "source": "MeteoAlarm",
+   "url": "https://meteoalarm.org",
+   "publishedAt": "2026-12-26T11:12:24.303Z",
+   "sample": false
+  },
+  {
+   "id": "FR-fc8516992d79",
+   "market": "FR",
+   "category": "strike",
+   "title": {
+    "es": "Grève Corsica Linea Marseille : reprise après une semaine d’arrêt",
+    "en": "Grève Corsica Linea Marseille : reprise après une semaine d’arrêt"
+   },
+   "note": {
+    "es": "Noticia en 4 medios. Titular original; abre la noticia para ver el detalle.",
+    "en": "Covered by 4 outlets. Original headline; open the story for details."
+   },
+   "source": "horticulture-abadie-pyrenees.com",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQcEtHU0hWN0Y1SnE5RWxWcHBiYk9CWUhYLTYyOC0zdzRBTDhpRzVfdHZMM1dVU2l5SzEzX3lrenVkNXczN08wWnRzNGZBblBhdXBRbjdWMDVySlNvOHBLeWt4NXpwdFo4RklmbnBEbTZURktURjlaeEFWeURacmZNX0JQNDVpVVphVW1ISmdLZGg?oc=5",
+   "publishedAt": "2026-12-26T05:16:08.000Z",
+   "original": true,
+   "sample": false
+  },
+  {
+   "id": "GR-bc819638a4a3",
+   "market": "GR",
+   "category": "weather",
+   "title": {
+    "es": "Aviso naranja por lluvias intensas en 2 zonas de Grecia",
+    "en": "Orange warning for heavy rain in 2 areas of Greece"
+   },
+   "note": {
+    "es": "Revisa piezas de exterior en la zona y prevé posibles retrasos.",
+    "en": "Review outdoor content in the area and allow for possible delays."
+   },
+   "source": "MeteoAlarm",
+   "url": "https://meteoalarm.org",
+   "publishedAt": "2026-12-26T00:00:00.000Z",
+   "sample": false
+  },
+  {
+   "id": "GR-1e1559035397",
+   "market": "GR",
+   "category": "election",
+   "title": {
+    "es": "Εκλογές 2027: Πάνω από 40 χώρες στις κάλπες, σε δοκιμασία οι διεθνείς ισορροπίες",
+    "en": "Εκλογές 2027: Πάνω από 40 χώρες στις κάλπες, σε δοκιμασία οι διεθνείς ισορροπίες"
+   },
+   "note": {
+    "es": "Noticia en 19 medios. Titular original; abre la noticia para ver el detalle.",
+    "en": "Covered by 19 outlets. Original headline; open the story for details."
+   },
+   "source": "Euronews.com",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdVhydnNySFZmblI3NXAtSEdhbFlteEUzbUsyWUJ2UUFGWkdxcTVZWEtacWh4dWxxZGZaS1hxUDBseU5IOFEwbjA3UG1VRW0zV3VOZEU2dEQ2RXl0NFptTkxMa3prUklfUDdjaE0ybk5HSDZpNnNxbWJ4U3VULVNvWUhHR09nMk56Sl9VZXEzS3JIVHRUWTdnTHh1bHJsd2RiS3RraDdFLWtQZEk?oc=5",
+   "publishedAt": "2026-12-26T10:54:59.000Z",
+   "original": true,
+   "sample": false
+  },
+  {
+   "id": "IE-d07fe679b1dc",
+   "market": "IE",
+   "category": "strike",
+   "title": {
+    "es": "US warship spotted off Cuba as fears of military strike mount",
+    "en": "US warship spotted off Cuba as fears of military strike mount"
+   },
+   "note": {
+    "es": "Noticia en 5 medios. Titular original; abre la noticia para ver el detalle.",
+    "en": "Covered by 5 outlets. Original headline; open the story for details."
+   },
+   "source": "BreakingNews.ie",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRWhORTFXWEdLVlNOQ2hGNDBUU2lxczAwSV82OWFpbFlvcHNYLTZJUWZYaG94YThTdjJ3V0lmRm1iLUxScThueVBlZUxNWk1vQlh2Z3AyMXV6MUpVNU9FR2hUaUZMdTZiYno3RnFZdS1WeHdqeXRudlNPN2g3Slo0QnRnb21wSF9Qb195U2MzeFJrSmlzQThDbFIwS0h6WC1fZEZRdFdwLWR3YUFPbjVVTA?oc=5",
+   "publishedAt": "2026-12-26T08:05:50.000Z",
+   "original": true,
+   "sample": false
+  },
+  {
+   "id": "IT-57759fd81dc5",
+   "market": "IT",
+   "category": "weather",
+   "title": {
+    "es": "Aviso naranja por viento fuerte en Sardegna",
+    "en": "Orange warning for strong winds in Sardegna"
+   },
+   "note": {
+    "es": "Revisa piezas de exterior en la zona y prevé posibles retrasos.",
+    "en": "Review outdoor content in the area and allow for possible delays."
+   },
+   "source": "MeteoAlarm",
+   "url": "https://meteoalarm.org",
+   "publishedAt": "2026-12-26T11:12:24.303Z",
+   "sample": false
+  },
+  {
+   "id": "IT-42d57f3c12dd",
+   "market": "IT",
+   "category": "strike",
+   "title": {
+    "es": "Centro commerciale I Gigli aperto a Santo Stefano, scatta lo sciopero",
+    "en": "Centro commerciale I Gigli aperto a Santo Stefano, scatta lo sciopero"
+   },
+   "note": {
+    "es": "Noticia en 7 medios. Titular original; abre la noticia para ver el detalle.",
+    "en": "Covered by 7 outlets. Original headline; open the story for details."
+   },
+   "source": "FirenzeToday",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMmZDZm9CaldCaVJEWDkwTXdlVDkxNWhRTEdJYzdpVlMzNTlWRmpqTjdHeGFqWjR0WDhDd1FPa0pIZFQ5Q1BUcFVBWEtDNjRpam1RSlhvNEJ0cl9EUnBsNG5TQnBOYWdiSGNOakkxR1ZfTm53dUUycC1MekF3eW5fQw?oc=5",
+   "publishedAt": "2026-12-26T10:50:02.000Z",
+   "original": true,
+   "sample": false
+  },
+  {
+   "id": "NL-68ca2a4c3e27",
+   "market": "NL",
+   "category": "election",
+   "title": {
+    "es": "Alblasserdam zoekt stembureauleden en tellers voor verkiezingen",
+    "en": "Alblasserdam zoekt stembureauleden en tellers voor verkiezingen"
+   },
+   "note": {
+    "es": "Noticia en 4 medios. Titular original; abre la noticia para ver el detalle.",
+    "en": "Covered by 4 outlets. Original headline; open the story for details."
+   },
+   "source": "AD.nl",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNS0FLUmd6bXhBeVFRMDEwWURDcjR4TUNQeDBnUHNqM1BfVFQ0UTVoeGtSTGQ0YzZHa2w5MlpJdGNsTkRuYTNITTNKVEFKSzIzU3VDUFhEckJtN0NLWURWWnZfN2dXeFFsQjN3d3FRaW5HZE11NG5EbkFCNGI5WlJKRFhfb2huLWQwS0QxemxYRExmamVBQ1oyMWdoZTRXMHFMUW5aUlVZaw?oc=5",
+   "publishedAt": "2026-12-25T11:32:41.000Z",
+   "original": true,
+   "sample": false
+  },
+  {
+   "id": "PL-f2527aae3ed5",
+   "market": "PL",
+   "category": "election",
+   "title": {
+    "es": "Są Polacy, którzy wierzą, że wybory wygra Grzegorz Braun. Nowy sondaż",
+    "en": "Są Polacy, którzy wierzą, że wybory wygra Grzegorz Braun. Nowy sondaż"
+   },
+   "note": {
+    "es": "Noticia en 5 medios. Titular original; abre la noticia para ver el detalle.",
+    "en": "Covered by 5 outlets. Original headline; open the story for details."
+   },
+   "source": "Rzeczpospolita",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcVU0R0VPNmNEU1ZuR1h4M05DZ2Y2M1daMmdnd1d1d0c3ZWNWNEhlcEVKRlFJTzRkRDBJMXZXcnFuSmlaNzUwWVE3elpQdmpRLUgwRTlzQnFIbHFqRlBuZVI4NW1qNmdGODBqM2xmT29KcW5GRGRHeTBNbHJtb3A3S1ZWVTVjYTF5ZVZsa1ViWjNiY2xzSUFNMXJEa0dWMHNqS09MSjc3T0g?oc=5",
+   "publishedAt": "2026-12-26T06:05:06.000Z",
+   "original": true,
+   "sample": false
+  },
+  {
+   "id": "PT-09c27e84d662",
+   "market": "PT",
+   "category": "strike",
+   "title": {
+    "es": "Greve: Natal passou, o lixo ficou. Resíduos acumulam-se nas ruas",
+    "en": "Greve: Natal passou, o lixo ficou. Resíduos acumulam-se nas ruas"
+   },
+   "note": {
+    "es": "Noticia en 22 medios. Titular original; abre la noticia para ver el detalle.",
+    "en": "Covered by 22 outlets. Original headline; open the story for details."
+   },
+   "source": "CNN Portugal",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNRnIwb0FHSG56dk90TXVwWE1ZTlY3SklmeFJvN1UxUEtKT3hocUZUWEVKVDlocnoxX1UzYWxobFVsdjd0aUIxQnEzeXBxdzVjM2RHOW1lSFVaT1MwalVCUTB3TkRwQmZ2WkxRV2wzaDN1bzRfU2JlS014R21MSS13bEZNQWxTZWVPZW1zcVgyMzZnRW5vdzJMWENpY2pQQ1o2Nk9KRWZ5Yy11YnZmaFVnT3VCM0FpSG8zZFVvQw?oc=5",
+   "publishedAt": "2026-12-26T10:01:45.000Z",
+   "original": true,
+   "sample": false
+  },
+  {
+   "id": "RO-38ceac85ef32",
+   "market": "RO",
+   "category": "mourning",
+   "title": {
+    "es": "Doliu în atletism: Clarence Munyai, campion sud-african la 200 m, a murit la 28 de ani",
+    "en": "Doliu în atletism: Clarence Munyai, campion sud-african la 200 m, a murit la 28 de ani"
+   },
+   "note": {
+    "es": "Noticia en 27 medios. Titular original; abre la noticia para ver el detalle.",
+    "en": "Covered by 27 outlets. Original headline; open the story for details."
+   },
+   "source": "Ziarul de Iaşi",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNZ2tyQWxQcFk2UkZYTzlZaHBUUlNSWUs3MjBKUG12cTdQTTgxMWx5aFFUQVlmajhoWE5Fd01TXzlXUHdxbzdyN09wMkFJeTVjZnJLWURLRGZxRUs2Y0ZEaEY1dDRsNVhWRUhZTnAxQ0JPVTJjRkFGU29kZldVMjc2ZUdIWFczcm1FUHJnbnBnTjRfNzZkcHNhTjZLSHNZM1c3Tk13dVlwSks0QThUd253RTlLZVJZWnl0dmZnQmtOcTV5R1VHMTg3YjduYw?oc=5",
+   "publishedAt": "2026-12-25T15:20:00.000Z",
+   "original": true,
+   "sample": false
+  },
+  {
+   "id": "RS-1f9b550d315d",
+   "market": "RS",
+   "category": "election",
+   "title": {
+    "es": "U Srbiji u nedelju izbori za predsednika Republike, u trci tri kandidata",
+    "en": "U Srbiji u nedelju izbori za predsednika Republike, u trci tri kandidata"
+   },
+   "note": {
+    "es": "Noticia en 7 medios. Titular original; abre la noticia para ver el detalle.",
+    "en": "Covered by 7 outlets. Original headline; open the story for details."
+   },
+   "source": "Радио-телевизија Војводине",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOQVNDZ2dtVVRDV0lEYnR5bFNOZWcyX3RaMGMxWVV3UGJjakxIdHFwVThQLXkzcFU1SGVsWGNhR0h3U2FZTndoNVR1N3JGaUNVRTJaTl84ZGRjZ2U5V1haWG5zMGR3UjBCck14MGtwWHlnYl9HX0k5SHRNRU84VU13SEZ2OU1uMmt5WEZXanREVDl5bF9qT20xODd5S0R5VVVLZmhCM1BPSF8yeHFyU0RLeDhxak5pWTFUQjJVaXJXN1JXVDFURk1PdVpjZC1iN2FFbjA0bA?oc=5",
+   "publishedAt": "2026-12-25T14:04:35.000Z",
+   "original": true,
+   "sample": false
+  },
+  {
+   "id": "ES-57759fd81dc5",
+   "market": "ES",
+   "category": "weather",
+   "title": {
+    "es": "Aviso naranja por viento fuerte en 2 zonas de España",
+    "en": "Orange warning for strong winds in 2 areas of Spain"
+   },
+   "note": {
+    "es": "Revisa piezas de exterior en la zona y prevé posibles retrasos.",
+    "en": "Review outdoor content in the area and allow for possible delays."
+   },
+   "source": "MeteoAlarm",
+   "url": "https://meteoalarm.org",
+   "publishedAt": "2026-12-26T11:12:24.303Z",
+   "sample": false
+  },
+  {
+   "id": "ES-5afce331937a",
+   "market": "ES",
+   "category": "strike",
+   "title": {
+    "es": "CCOO y CGT califican de éxito la primera huelga general de riders en España",
+    "en": "CCOO y CGT califican de éxito la primera huelga general de riders en España"
+   },
+   "note": {
+    "es": "Noticia en 34 medios. Titular original; abre la noticia para ver el detalle.",
+    "en": "Covered by 34 outlets. Original headline; open the story for details."
+   },
+   "source": "El Salto",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxObzZ5aE1yTHFROElQMFE1Zm0wWWVDNTlrM3RuQ291ZGE3M3lFY1NQeE9kQ09YSTVrS1ptVnB4WF9idENVTWhZNUJCTHdzV3BnX3BVZll5VWZRd0VoTFQ3WldlWDEtVm0zMU82Ti16WDdDem9mMmttMkxxVGxqOUFFRGNzamt3NjBFWkE2VE9VYmpWMEZ5ekZKNlNhQ0hVREJPdEVsTGRMdw?oc=5",
+   "publishedAt": "2026-12-26T08:58:00.000Z",
+   "original": true,
+   "sample": false
+  },
+  {
+   "id": "UA-f69bbda47954",
+   "market": "UA",
+   "category": "election",
+   "title": {
+    "es": "Не можуть виграти вибори, тому хочуть керувати країною через конкурсні комісії – експерт про оточення Фіали та Федорова",
+    "en": "Не можуть виграти вибори, тому хочуть керувати країною через конкурсні комісії – експерт про оточення Фіали та Федорова"
+   },
+   "note": {
+    "es": "Noticia en 7 medios. Titular original; abre la noticia para ver el detalle.",
+    "en": "Covered by 7 outlets. Original headline; open the story for details."
+   },
+   "source": "Ukranews",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxONVVZbE9WbndFcnl6OFdMUVRHdDlOZXVZTnk1a3RUaVJXanJQZHlDSDJ3RjBxcTJ5V1JQQ0JXRXVaVVplVXI1N0N0OFRqajBXbDFLTGUxZmNKU1c1djRZdlI3cm1YNlFGVXRDUTRiNlhMVUxTOGk4MFJuU3laSnphOUFRYVl1MUd5YS1TQlZtQVZBM0cyNlotYmxJZEUzWFhoWUhWSEVBb1d6Xzl6SW5lbFhvZFFFYjBVQmRsQm1CWVJmdk1KbzhZV9IBzgFBVV95cUxQdHAxTTROZWpkNEY4NGw2Y2lDWXcyLUc4dGxGVEhoWGx3NDhNZ09BdS03WTFvVUpid3QzWGUtVHpmLUdfeEt4aXpOdDFINVQ5T2l3eW9MM0JQeVlJaEloeUdna3N5SGVRQXMzTFEyT25mNDVkT3ZYeldTSVlxbmxOREpBY2gzc3V2ZUNMVEZia01JQlVscEtpeVUwU0pnUEw5dDR6cGk2RngzMUhMZDVEV2Z4LWFya0JSQXB4TndnV3lOUldVY0J6cG14UWdrUQ?oc=5",
+   "publishedAt": "2026-12-25T10:45:01.000Z",
+   "original": true,
+   "sample": false
+  },
+  {
+   "id": "UK-43454472f160",
+   "market": "UK",
+   "category": "weather",
+   "title": {
+    "es": "Aviso naranja por inundaciones en 4 zonas del Reino Unido",
+    "en": "Orange warning for flooding in 4 areas of the United Kingdom"
+   },
+   "note": {
+    "es": "Revisa piezas de exterior en la zona y prevé posibles retrasos.",
+    "en": "Review outdoor content in the area and allow for possible delays."
+   },
+   "source": "MeteoAlarm",
+   "url": "https://meteoalarm.org",
+   "publishedAt": "2026-12-25T16:30:27.000Z",
+   "sample": false
+  },
+  {
+   "id": "UK-5934520d6df3",
+   "market": "UK",
+   "category": "strike",
+   "title": {
+    "es": "Revealed: How Tube strike on New Year’s Eve will hit services",
+    "en": "Revealed: How Tube strike on New Year’s Eve will hit services"
+   },
+   "note": {
+    "es": "Noticia en 6 medios. Titular original; abre la noticia para ver el detalle.",
+    "en": "Covered by 6 outlets. Original headline; open the story for details."
+   },
+   "source": "London Evening Standard",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNmJHUkswazVnbm44emh3Q3lGQmlOVG1ja1pjZzVOMTFncjgyOXoxd0lsUXpCRmltaGo3N1JjNy1wQzE1TDhxQTE2LTdkNmhYazQwZTVPdElJV0YtN0pqcFhUbDJaOUMyNmc1MEtRMXlNek91bVY0ZWZJOXVEOS1lUWtvYXpUbENlMkMzQzlXSEVNT3RSU3MxWldCdWV6aU9FTjhYV1VJRTI1OW1RX095Mnhzd0M?oc=5",
+   "publishedAt": "2026-12-26T10:21:46.000Z",
+   "original": true,
+   "sample": false
+  }
+ ]
+}
