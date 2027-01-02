@@ -1,0 +1,515 @@
+{
+ "version": 1,
+ "generatedAt": "2027-01-02T11:42:53.236Z",
+ "mode": "free",
+ "model": "free",
+ "markets": [
+  "AL",
+  "AT",
+  "BE",
+  "BA",
+  "BG",
+  "HR",
+  "CZ",
+  "DK",
+  "EE",
+  "FI",
+  "FR",
+  "DE",
+  "GR",
+  "HU",
+  "IE",
+  "IT",
+  "LV",
+  "LT",
+  "MK",
+  "NL",
+  "NO",
+  "PL",
+  "PT",
+  "RO",
+  "RS",
+  "SK",
+  "SI",
+  "ES",
+  "SE",
+  "CH",
+  "UA",
+  "UK"
+ ],
+ "items": [
+  {
+   "id": "BE-7eeebb423628",
+   "market": "BE",
+   "category": "election",
+   "title": {
+    "es": "Des élections inévitables ? Toute une année en affaires courantes ? Les risques pour votre portefeuille ? En pleine crise politique, voici les réponses aux 10 questions que l’on se pose au moment d’entrer en 2027",
+    "en": "Des élections inévitables ? Toute une année en affaires courantes ? Les risques pour votre portefeuille ? En pleine crise politique, voici les réponses aux 10 questions que l’on se pose au moment d’entrer en 2027"
+   },
+   "note": {
+    "es": "Noticia en 4 medios. Titular original; abre la noticia para ver el detalle.",
+    "en": "Covered by 4 outlets. Original headline; open the story for details."
+   },
+   "source": "Sudinfo",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxORmxvRjdDbTRMdkhmSi1kN3RpUHRFSUl2TU1EZ29WMnUwUkJWdHlncUtyazQ3dEMxenNnV2hWdU9sb3ZGTjZabkM4Z2VucW9ycjBnSko1UlFQcDViS3RXbFlrd0UwaDd1Qncta2phemY2c0dYLUdsbTJxQWgxdXV0UjVDRTBNc1Z4eWsxam9PQ1h2RG5IVG0zb0c1S1VVbjZnbkJxMy1VZEZvMUdtMEhzbkJTWF9TWDdJeV91Z19qOW1EY0RmSWkySFBjVVo?oc=5",
+   "publishedAt": "2027-01-01T13:00:00.000Z",
+   "original": true,
+   "sample": false
+  },
+  {
+   "id": "BA-f1cfa9b4fcb2",
+   "market": "BA",
+   "category": "weather",
+   "title": {
+    "es": "Aviso naranja por viento fuerte en 9 zonas de Bosnia",
+    "en": "Orange warning for strong winds in 9 areas of Bosnia"
+   },
+   "note": {
+    "es": "Revisa piezas de exterior en la zona y prevé posibles retrasos.",
+    "en": "Review outdoor content in the area and allow for possible delays."
+   },
+   "source": "MeteoAlarm",
+   "url": "https://meteoalarm.org",
+   "publishedAt": "2027-01-01T23:00:00.000Z",
+   "sample": false
+  },
+  {
+   "id": "BA-71d89726876d",
+   "market": "BA",
+   "category": "weather",
+   "title": {
+    "es": "Aviso naranja por lluvias intensas en 3 zonas de Bosnia",
+    "en": "Orange warning for heavy rain in 3 areas of Bosnia"
+   },
+   "note": {
+    "es": "Revisa piezas de exterior en la zona y prevé posibles retrasos.",
+    "en": "Review outdoor content in the area and allow for possible delays."
+   },
+   "source": "MeteoAlarm",
+   "url": "https://meteoalarm.org",
+   "publishedAt": "2027-01-01T23:00:00.000Z",
+   "sample": false
+  },
+  {
+   "id": "BG-c64aa6f6f478",
+   "market": "BG",
+   "category": "weather",
+   "title": {
+    "es": "Aviso naranja por viento fuerte en 3 zonas de Bulgaria",
+    "en": "Orange warning for strong winds in 3 areas of Bulgaria"
+   },
+   "note": {
+    "es": "Revisa piezas de exterior en la zona y prevé posibles retrasos.",
+    "en": "Review outdoor content in the area and allow for possible delays."
+   },
+   "source": "MeteoAlarm",
+   "url": "https://meteoalarm.org",
+   "publishedAt": "2027-01-02T11:41:21.009Z",
+   "sample": false
+  },
+  {
+   "id": "BG-3fb784c59edf",
+   "market": "BG",
+   "category": "election",
+   "title": {
+    "es": "Лидерката на венецуелската опозиция призова за демонстрации с искане за президентски избори през 2027 г.",
+    "en": "Лидерката на венецуелската опозиция призова за демонстрации с искане за президентски избори през 2027 г."
+   },
+   "note": {
+    "es": "Noticia en 8 medios. Titular original; abre la noticia para ver el detalle.",
+    "en": "Covered by 8 outlets. Original headline; open the story for details."
+   },
+   "source": "БТА",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNeEExTXBDUDhTejhVLXNXQUpjZVJsQmd6cFNCTENzZDM5WHhZRTh0NU94blI5V3Y5VDkybXZSOFQ4UHBPTW8wWEVYdHYyTmUyUDFFeXdpMmR4Y2hBTXBLZVpEN1pncEVoWFc0STdHcmkwVXdxX1JMRy1feFcyUFh0Ti1kTTI1cmh5Yk50QUdkR3lyVTVVWDFjLXE3M1BsOFJaSmZ0a3hyWTA0MlFIaG5adEp2VHdnaDZYczNTNjBB?oc=5",
+   "publishedAt": "2027-01-01T17:25:55.000Z",
+   "original": true,
+   "sample": false
+  },
+  {
+   "id": "HR-f1cfa9b4fcb2",
+   "market": "HR",
+   "category": "weather",
+   "title": {
+    "es": "Aviso naranja por viento fuerte en 4 zonas de Croacia",
+    "en": "Orange warning for strong winds in 4 areas of Croatia"
+   },
+   "note": {
+    "es": "Revisa piezas de exterior en la zona y prevé posibles retrasos.",
+    "en": "Review outdoor content in the area and allow for possible delays."
+   },
+   "source": "MeteoAlarm",
+   "url": "https://meteoalarm.org",
+   "publishedAt": "2027-01-01T23:01:01.000Z",
+   "sample": false
+  },
+  {
+   "id": "HR-647f53fd9586",
+   "market": "HR",
+   "category": "weather",
+   "title": {
+    "es": "Aviso naranja por lluvias intensas en 2 zonas de Croacia",
+    "en": "Orange warning for heavy rain in 2 areas of Croatia"
+   },
+   "note": {
+    "es": "Revisa piezas de exterior en la zona y prevé posibles retrasos.",
+    "en": "Review outdoor content in the area and allow for possible delays."
+   },
+   "source": "MeteoAlarm",
+   "url": "https://meteoalarm.org",
+   "publishedAt": "2027-01-02T09:37:13.000Z",
+   "sample": false
+  },
+  {
+   "id": "CZ-c64aa6f6f478",
+   "market": "CZ",
+   "category": "weather",
+   "title": {
+    "es": "Aviso naranja por viento fuerte en 7 zonas de Chequia",
+    "en": "Orange warning for strong winds in 7 areas of Czechia"
+   },
+   "note": {
+    "es": "Revisa piezas de exterior en la zona y prevé posibles retrasos.",
+    "en": "Review outdoor content in the area and allow for possible delays."
+   },
+   "source": "MeteoAlarm",
+   "url": "https://meteoalarm.org",
+   "publishedAt": "2027-01-02T09:12:28.000Z",
+   "sample": false
+  },
+  {
+   "id": "CZ-d6809ae62ef8",
+   "market": "CZ",
+   "category": "election",
+   "title": {
+    "es": "Kandidáti Praha-Březiněves – Komunální volby 2026",
+    "en": "Kandidáti Praha-Březiněves – Komunální volby 2026"
+   },
+   "note": {
+    "es": "Noticia en 3 medios. Titular original; abre la noticia para ver el detalle.",
+    "en": "Covered by 3 outlets. Original headline; open the story for details."
+   },
+   "source": "Pražský deník",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVFgySlZCZnQ1c1RhODV5RDRBY3dnWEhsay1NYmY2UWNmcXdNOGRTcUJ6M2V1Z2VKRXNQMXVhTUR5TDE1WTBINTJwZmJ2MW1WbkZJS09mdllZQ0pFZ2Iwam1yeTNhRmJHQWFidW5jenNBU0lGbTA3aHRxcjRGN0ZscHZ1NUVEMjZRd0NxNk1jNGIxcjBy?oc=5",
+   "publishedAt": "2027-01-01T22:21:09.000Z",
+   "original": true,
+   "sample": false
+  },
+  {
+   "id": "FR-22e500c3e308",
+   "market": "FR",
+   "category": "weather",
+   "title": {
+    "es": "Aviso naranja por riesgo de aludes en 6 zonas de Francia",
+    "en": "Orange warning for avalanche risk in 6 areas of France"
+   },
+   "note": {
+    "es": "Revisa piezas de exterior en la zona y prevé posibles retrasos.",
+    "en": "Review outdoor content in the area and allow for possible delays."
+   },
+   "source": "MeteoAlarm",
+   "url": "https://meteoalarm.org",
+   "publishedAt": "2027-01-02T11:00:17.000Z",
+   "sample": false
+  },
+  {
+   "id": "FR-ae42262d5b2c",
+   "market": "FR",
+   "category": "strike",
+   "title": {
+    "es": "Roanne. Un quatrième jour de grève aux urgences de l’hôpital pour mettre un terme aux « hospitalisations couloir »",
+    "en": "Roanne. Un quatrième jour de grève aux urgences de l’hôpital pour mettre un terme aux « hospitalisations couloir »"
+   },
+   "note": {
+    "es": "Noticia en 5 medios. Titular original; abre la noticia para ver el detalle.",
+    "en": "Covered by 5 outlets. Original headline; open the story for details."
+   },
+   "source": "Le Progrès",
+   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQallic192NTJaVzBycFVNZWFGT0FYS2RBcU5Jb1M3Q29yTnp5d1NhOTBRTDZzbHkyV2ZTV3ZnTk8tUEFudjBmY2d3dm56MXBEc2d3Q0lPMWlFNzJNaS1vcjNXZy1tWTRUMGNYRllSZTlnMEV4Q0tfQ29ESllMNElkMmNsQWI1NHIyTU5BaWY1eTM3cW1pVkY0M2pISjVSQ1ZLNzQ4TXVUMDdXOXRBMUxmWURQLTJ2R0RUa2RQcjF1bHRIV0dkLVE4dXZjXzVaZC1xNjh5eFpLRTc5LXNBd1lBVEZXdHpzcW9aTFE?oc=5",
+   "publishedAt": "2027-01-01T18:00:06.000Z",
+   "original": true,
+   "sample": false
+  },
+  {
+   "id": "GR-2f44621bbe90",
+   "market": "GR",
+   "category": "election",
+   "title": {
+    "es": "Βενεζουέλα: Σε διαδηλώσεις καλεί η Ματσάδο και ζητά εκλογές",
+    "en": "Βενεζουέλα: Σε διαδηλώσεις καλεί η Ματσάδο και ζητά εκλογές"
+   },
+   "note": {
+    "es": "Noticia en 5 medios. Titular original; abre la noticia para ver el detalle.",
+    "en": "Covered by 5 outlets. Original headline; open the story for details."
+   },
+   "source": "η ναυτεμπορικη",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVW5GeXZIYU43Rk8zOWVUdm81NjZoR3VnOVlzb3o0SFZ3dmR1QVBHT0pYYjh1dm5PYzBLdlhoRGtja0dVTmxoRjlJV2FJSmdyUzRXUTFJWmw0NEk0bXptRVlDU1VhYTJETlVpNDN2TmdWcW1tckdNeDdveEFRcVFXc3dRMkhhXzRkWmU0dkp5MDJKeWdnbUY5SzZjbzNmMFZtTXA4NjZqUlpaQQ?oc=5",
+   "publishedAt": "2027-01-01T18:34:23.000Z",
+   "original": true,
+   "sample": false
+  },
+  {
+   "id": "HU-71d89726876d",
+   "market": "HU",
+   "category": "weather",
+   "title": {
+    "es": "Aviso naranja por lluvias intensas en Southern Transdanubia",
+    "en": "Orange warning for heavy rain in Southern Transdanubia"
+   },
+   "note": {
+    "es": "Revisa piezas de exterior en la zona y prevé posibles retrasos.",
+    "en": "Review outdoor content in the area and allow for possible delays."
+   },
+   "source": "MeteoAlarm",
+   "url": "https://meteoalarm.org",
+   "publishedAt": "2027-01-01T23:00:00.000Z",
+   "sample": false
+  },
+  {
+   "id": "HU-d19b33fbb3d7",
+   "market": "HU",
+   "category": "mourning",
+   "title": {
+    "es": "Itthon: Virrasztás a Kossuth téren a zalaszentbalázsi gyerekgyilkosság után – közös gyász",
+    "en": "Itthon: Virrasztás a Kossuth téren a zalaszentbalázsi gyerekgyilkosság után – közös gyász"
+   },
+   "note": {
+    "es": "Noticia en 3 medios. Titular original; abre la noticia para ver el detalle.",
+    "en": "Covered by 3 outlets. Original headline; open the story for details."
+   },
+   "source": "| hvg.hu",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPWVB0ekVCTVdJQkFQV2pDdXBLRF9vcnNuY1VINF9wd0dvVGFHeDl0dktmNkJSYVp6RnlCWFNuenM3OGMyTGxRb25XbTh2Mnk3d0MxQUlqOUI0c1NRX2xZNjF0MG9DQUd6bU82bFYzR09TYzI1SURaUXFZQ3FzRkdSelo1LW1FQ0hseHpGaWY3cXAyN09vNHRmSXNMWkFPekota01yRkxkVTluaFBDbkdiMFZMYVJmcnYzTkQzMDNpMmJoUGYtb1E?oc=5",
+   "publishedAt": "2027-01-01T17:59:41.000Z",
+   "original": true,
+   "sample": false
+  },
+  {
+   "id": "IT-c64aa6f6f478",
+   "market": "IT",
+   "category": "weather",
+   "title": {
+    "es": "Aviso naranja por viento fuerte en 11 zonas de Italia",
+    "en": "Orange warning for strong winds in 11 areas of Italy"
+   },
+   "note": {
+    "es": "Revisa piezas de exterior en la zona y prevé posibles retrasos.",
+    "en": "Review outdoor content in the area and allow for possible delays."
+   },
+   "source": "MeteoAlarm",
+   "url": "https://meteoalarm.org",
+   "publishedAt": "2027-01-02T09:00:00.000Z",
+   "sample": false
+  },
+  {
+   "id": "IT-1ae9734994d5",
+   "market": "IT",
+   "category": "election",
+   "title": {
+    "es": "2027, l’anno delle elezioni",
+    "en": "2027, l’anno delle elezioni"
+   },
+   "note": {
+    "es": "Noticia en 8 medios. Titular original; abre la noticia para ver el detalle.",
+    "en": "Covered by 8 outlets. Original headline; open the story for details."
+   },
+   "source": "Ciociaria Oggi",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNNmt4Snk5c29UZ1NYNWxSTDBoLW9uRnF5N3BqUkxmVXZldzZkcEFoMjVmTEx6cUd4clhJQkxOYmdQYVluSTQyVFBMbmVzLThvdzBJcXNoU0lsWF9jQVh4djN0LWk5T3p0aVdQRWFTVlY1Ni0zWnNhczFyNzFtdGhWYVQ2amx4bkk?oc=5",
+   "publishedAt": "2027-01-02T08:06:30.000Z",
+   "original": true,
+   "sample": false
+  },
+  {
+   "id": "PL-190ed0220dac",
+   "market": "PL",
+   "category": "election",
+   "title": {
+    "es": "Wybory parlamentarne 2027. Sondaż: Donald Tusk będzie premierem Polski pod koniec roku?",
+    "en": "Wybory parlamentarne 2027. Sondaż: Donald Tusk będzie premierem Polski pod koniec roku?"
+   },
+   "note": {
+    "es": "Noticia en 7 medios. Titular original; abre la noticia para ver el detalle.",
+    "en": "Covered by 7 outlets. Original headline; open the story for details."
+   },
+   "source": "Wprost",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQYV9oNHZXMTBnMm90d1g0V0p6eVo0dkRjTGZvbW1TSzBEWGstOWozdmlNY3h2anJ0Mmx5cjBlUS1lcjNqQl8zNDBUVFdKNUIzVWdBWUJJdnZzWHBQSUdpSllZbkhydWxDTWtyNEpocEZteHVTLW9oWHN4YlBPbUtpMHNPMzBFVWN6Qm02bEsyX21XSlFZaWhiMHBkdDZpVUNIQ3pmdWNaSUIwLTZUYkRrUVZDUUliUkZINzAwSHhMNkY4WDE0a0tyaGREdVZfMkdZbmNz0gHCAUFVX3lxTE5manplZkNVS3BFN25xNHpBd0ltYnFGWl95dDNHV25wS05VNl91bE1kaUpPWTFya1ZpeFFFRE9NNnlrNkg2NVBrdFZ1UHRhX1U2N3JkTEJhcEh1V0RBV2JzYzluVW1QcHB6WTRMQWxGLTV0S2ZOcENYQnhzQ2RUcVJoenNXUUo4MUY1STJ6Q0hodjV0UlU2RDBGSmhjYU5UeElUQ3ZSdWhaRHNQTUJVRWxxSjY3Q0tEQU9TaXRLdXItSjJB?oc=5",
+   "publishedAt": "2027-01-02T08:52:00.000Z",
+   "original": true,
+   "sample": false
+  },
+  {
+   "id": "PT-e6cbae467321",
+   "market": "PT",
+   "category": "strike",
+   "title": {
+    "es": "Greve de maquinistas suprimiu 96 comboios até às 8h",
+    "en": "Greve de maquinistas suprimiu 96 comboios até às 8h"
+   },
+   "note": {
+    "es": "Noticia en 12 medios. Titular original; abre la noticia para ver el detalle.",
+    "en": "Covered by 12 outlets. Original headline; open the story for details."
+   },
+   "source": "Público",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOblFfRnN6clo4aGpHWU5MZzlZQlNRZE9Mdi1mY2tJVkNRckVROFZZVHlQZHhDZFd0MXVlRlpaOExCVkFjaDhfUG1Zbm45M1RKMG9hNE1vQ0JXd0hZUGtLQUpScXRjMGRzdExDVnREajBxMy1yVnQyTldxbjd6V2FBMU9ubGxKc21QWG9CMkpRQk5QVnVCZXZxSFhtbjdNeTY2MjdsMV9tRQ?oc=5",
+   "publishedAt": "2027-01-01T13:51:48.000Z",
+   "original": true,
+   "sample": false
+  },
+  {
+   "id": "RO-55c32192192f",
+   "market": "RO",
+   "category": "mourning",
+   "title": {
+    "es": "Doliu în lumea muzicii. S-a stins Dan Grigore, ambasadorul pianului românesc",
+    "en": "Doliu în lumea muzicii. S-a stins Dan Grigore, ambasadorul pianului românesc"
+   },
+   "note": {
+    "es": "Noticia en 17 medios. Titular original; abre la noticia para ver el detalle.",
+    "en": "Covered by 17 outlets. Original headline; open the story for details."
+   },
+   "source": "Ziarul Faclia",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQ0VBRFNtencwRjRqdkFFZ1hPMWZVMmo4RExrWkJOUk1xVHR4S1NSYnBhMGZ5UVdJbzhPQm9yTEZVWFNoeDl5eHAzYWlFMF9hSER1OW84d3dGcmZRWmlWaHFnT3dYRXBLblVSejRyX2xvSjBsQW1wSGlHUE1ObU1YNUM5UXlNME5MTlJNV3Y3QVNtU2FsUmxZOEhLbmM2bkRT?oc=5",
+   "publishedAt": "2027-01-01T19:13:27.000Z",
+   "original": true,
+   "sample": false
+  },
+  {
+   "id": "RS-647f53fd9586",
+   "market": "RS",
+   "category": "weather",
+   "title": {
+    "es": "Aviso naranja por lluvias intensas en Kosovo i Metohija",
+    "en": "Orange warning for heavy rain in Kosovo i Metohija"
+   },
+   "note": {
+    "es": "Revisa piezas de exterior en la zona y prevé posibles retrasos.",
+    "en": "Review outdoor content in the area and allow for possible delays."
+   },
+   "source": "MeteoAlarm",
+   "url": "https://meteoalarm.org",
+   "publishedAt": "2027-01-02T11:41:21.009Z",
+   "sample": false
+  },
+  {
+   "id": "RS-fa7f6cfa77d5",
+   "market": "RS",
+   "category": "election",
+   "title": {
+    "es": "Lokalni izbori 2027: Građani Pirota i sve tri opštine okruga na biralištima krajem godine",
+    "en": "Lokalni izbori 2027: Građani Pirota i sve tri opštine okruga na biralištima krajem godine"
+   },
+   "note": {
+    "es": "Noticia en 11 medios. Titular original; abre la noticia para ver el detalle.",
+    "en": "Covered by 11 outlets. Original headline; open the story for details."
+   },
+   "source": "Pirot Plus Online",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPc21Ka0ZFYXBoSTFwYnRZQ2RfRl9ZdmtFa1EzLVpqQUdyeG14WkhPLVdzZ2Fibk93cVJxMHVQVUNWaTM2bHdacXFXUzNCWVc5bWg0c044UHZjVDdFd2hVVXNmbFFfSkNvenYyS2Y3dWc5RnpMNFBmaEpnVDFDamVBT1pwMVFDbUwxeEhpSXplTnF2aTdIV1NBOGJaRzJBSnZVdzhKR3RJdlViRG91M3dUcEl1TTA?oc=5",
+   "publishedAt": "2027-01-02T07:37:49.000Z",
+   "original": true,
+   "sample": false
+  },
+  {
+   "id": "SK-c26db5cfcc77",
+   "market": "SK",
+   "category": "election",
+   "title": {
+    "es": "„Smer voľby vyhrá,“ verí si Fico a očakáva drsnú kampaň. Danko medzitým načrtol možné spojenectvá",
+    "en": "„Smer voľby vyhrá,“ verí si Fico a očakáva drsnú kampaň. Danko medzitým načrtol možné spojenectvá"
+   },
+   "note": {
+    "es": "Noticia en 11 medios. Titular original; abre la noticia para ver el detalle.",
+    "en": "Covered by 11 outlets. Original headline; open the story for details."
+   },
+   "source": "Pravda",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxORDF4alUyVENFczhQZG80SjhCY1VtX19BdVFWNEkwbGQ2SWRBaGQ0aEwyRVdKZnRUTGNnc2FkcnFhbGszN3NwbHVGX0lWS2pOLTFicmUxTVVQTkMxazBCRm5TQy1aVXlBTlJhUHRZQUNaeEYyQ21XZ2VtSTBXS2cxYk5oMFI4TnZFVzJvRExnRDV3d2I3eHd4VzFYWE45SjNXUXhwSXRNck1neTZrY2tQN2U1NVBJSkNPSTBVX0tQYUxSQ2VhMTFRekNLOG1YNW1lOU1WRVpfVFA5QzlB?oc=5",
+   "publishedAt": "2027-01-02T11:03:57.000Z",
+   "original": true,
+   "sample": false
+  },
+  {
+   "id": "SI-7e17099837e9",
+   "market": "SI",
+   "category": "weather",
+   "title": {
+    "es": "Aviso naranja por nieve y hielo en 5 zonas de Eslovenia",
+    "en": "Orange warning for snow and ice in 5 areas of Slovenia"
+   },
+   "note": {
+    "es": "Revisa piezas de exterior en la zona y prevé posibles retrasos.",
+    "en": "Review outdoor content in the area and allow for possible delays."
+   },
+   "source": "MeteoAlarm",
+   "url": "https://meteoalarm.org",
+   "publishedAt": "2026-12-31T23:00:00.000Z",
+   "sample": false
+  },
+  {
+   "id": "SI-f1cfa9b4fcb2",
+   "market": "SI",
+   "category": "weather",
+   "title": {
+    "es": "Aviso naranja por viento fuerte en 2 zonas de Eslovenia",
+    "en": "Orange warning for strong winds in 2 areas of Slovenia"
+   },
+   "note": {
+    "es": "Revisa piezas de exterior en la zona y prevé posibles retrasos.",
+    "en": "Review outdoor content in the area and allow for possible delays."
+   },
+   "source": "MeteoAlarm",
+   "url": "https://meteoalarm.org",
+   "publishedAt": "2027-01-01T23:00:00.000Z",
+   "sample": false
+  },
+  {
+   "id": "ES-c64aa6f6f478",
+   "market": "ES",
+   "category": "weather",
+   "title": {
+    "es": "Aviso naranja por viento fuerte en 9 zonas de España",
+    "en": "Orange warning for strong winds in 9 areas of Spain"
+   },
+   "note": {
+    "es": "Revisa piezas de exterior en la zona y prevé posibles retrasos.",
+    "en": "Review outdoor content in the area and allow for possible delays."
+   },
+   "source": "MeteoAlarm",
+   "url": "https://meteoalarm.org",
+   "publishedAt": "2027-01-02T02:00:00.000Z",
+   "sample": false
+  },
+  {
+   "id": "ES-f5ea23fdb15b",
+   "market": "ES",
+   "category": "strike",
+   "title": {
+    "es": "La segunda jornada de huelga de los repartidores a domicilio está teniendo un amplio seguimiento",
+    "en": "La segunda jornada de huelga de los repartidores a domicilio está teniendo un amplio seguimiento"
+   },
+   "note": {
+    "es": "Noticia en 15 medios. Titular original; abre la noticia para ver el detalle.",
+    "en": "Covered by 15 outlets. Original headline; open the story for details."
+   },
+   "source": "ORAIN",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNUmZLV0Y4dXpjcmw0cWJ4Qy1CdGtQZkJYX21qeVFoNGRUaExjRU0wd0E3SUpwYUlsdXVhNEIycFl0TDR4TVZLNXFnN1Z6aFBLTG8zSUViaGxNTEpacFFBc3VQYUdVeWtKMDRzYnlsQlBnN2NNRUJnVFpKNThtdWxpMU44OEdFdk1SZVVYOGNqU2Nmb20tUXRWcUVDXzlyYmxhRWQ2Rg?oc=5",
+   "publishedAt": "2027-01-02T07:37:43.000Z",
+   "original": true,
+   "sample": false
+  },
+  {
+   "id": "UA-b2de3296faac",
+   "market": "UA",
+   "category": "election",
+   "title": {
+    "es": "За незаконні вибори на окупованій Донеччині гауляйтер Пушилін отримав 15 років ув’язнення",
+    "en": "За незаконні вибори на окупованій Донеччині гауляйтер Пушилін отримав 15 років ув’язнення"
+   },
+   "note": {
+    "es": "Noticia en 8 medios. Titular original; abre la noticia para ver el detalle.",
+    "en": "Covered by 8 outlets. Original headline; open the story for details."
+   },
+   "source": "Інше ТВ",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBRYkZOYS1tamU0RTN0N1J6Rzg3bldlSHB0aGdGcjdKX3NKZklzS3h0UFp0bHktT2M1MTgyTjd1WU9SY0k3dGVIdmJoUlp1ZHZOQ0pSazV2OXc?oc=5",
+   "publishedAt": "2027-01-02T08:27:00.000Z",
+   "original": true,
+   "sample": false
+  }
+ ]
+}
